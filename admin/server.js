@@ -1251,6 +1251,12 @@ export const server = {
             en: 'Admin tools 2 (vehicles) off',
             de: 'Admin-Tools 2 (Fahrzeuge) aus',
         },
+        actionLog: {
+            ru: '~m~[A] {{name}} использовал {{command}}',
+            ua: '~m~[A] {{name}} використав {{command}}',
+            en: '~m~[A] {{name}} used {{command}}',
+            de: '~m~[A] {{name}} hat {{command}} benutzt',
+        },
     },
     quest: {
         noActive: {
