@@ -2207,6 +2207,45 @@ export const cef = {
         },
     },
 
+    tyreTread: {
+        name: {
+            ru: 'Протектор шин',
+            ua: 'Протектор шин',
+            en: 'Tyre tread',
+            de: 'Reifenprofil',
+        },
+        desc: {
+            ru: 'Рисунок шин: от него зависит, как машина держит заснеженную дорогу.',
+            ua: 'Малюнок шин: від нього залежить, як машина тримає засніжену дорогу.',
+            en: 'The pattern of the tyres: it decides how the car holds a snowy road.',
+            de: 'Das Muster der Reifen: Es entscheidet, wie das Auto auf Schnee haftet.',
+        },
+        standard: {
+            ru: 'Стандартный протектор',
+            ua: 'Стандартний протектор',
+            en: 'Standard tread',
+            de: 'Standardprofil',
+        },
+        standardDesc: {
+            ru: 'Заводские шины. На снегу держат дорогу хуже.',
+            ua: 'Заводські шини. На снігу тримають дорогу гірше.',
+            en: 'Factory tyres. They grip worse on snow.',
+            de: 'Werksreifen. Auf Schnee haften sie schlechter.',
+        },
+        winter: {
+            ru: 'Зимний протектор',
+            ua: 'Зимовий протектор',
+            en: 'Winter tread',
+            de: 'Winterprofil',
+        },
+        winterDesc: {
+            ru: 'Снег больше не снижает сцепление: машина держит дорогу так же, как без него.',
+            ua: 'Сніг більше не знижує зчеплення: машина тримає дорогу так само, як без нього.',
+            en: 'Snow no longer takes away grip: the car holds the road as it does without it.',
+            de: 'Schnee kostet keine Haftung mehr: Das Auto liegt so auf der Straße wie ohne ihn.',
+        },
+    },
+
     primaryColorType: {
         ru: 'Тип основного цвета',
         ua: 'Тип основного кольору',

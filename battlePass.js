@@ -2577,6 +2577,12 @@ export default {
                 de: 'Vinyl',
                 pl: 'Winyl',
             },
+            tyreTread: {
+                ru: 'Шины',
+                ua: 'Шини',
+                en: 'Tyres',
+                de: 'Reifen',
+            },
         },
         chips: {
             ru: 'Фишки',
