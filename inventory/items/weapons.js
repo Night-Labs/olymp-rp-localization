@@ -1319,6 +1319,15 @@ export const weapons = {
             },
         },
 
+        specialcarbine_mk2: {
+            name: {
+                ru: 'Специальный карабин Mk II',
+                ua: 'Спеціальний карабін Mk II',
+                en: 'Special Carbine Mk II',
+                de: 'Spezialkarabiner Mk II',
+            },
+        },
+
         precisionrifle: {
             name: {
                 ru: 'Прецизионная винтовка',

@@ -30,6 +30,12 @@ export default {
         en: 'The template of task #{{index}} is gone from the config, use /bp_refresh_tasks',
         de: 'Die Vorlage der Aufgabe #{{index}} fehlt in der Konfiguration, nutze /bp_refresh_tasks',
     },
+    levelTooHigh: {
+        ru: 'В этом сезоне уровней: {{max}}',
+        ua: 'У цьому сезоні рівнів: {{max}}',
+        en: 'This season has {{max}} levels',
+        de: 'Diese Saison hat {{max}} Level',
+    },
     noCandidates: {
         ru: 'Нет доступных игроку заданий этой сложности для замены',
         ua: 'Немає доступних гравцеві завдань цієї складності для заміни',

@@ -13,6 +13,9 @@ import transferLimit from './transferLimit';
 import darts from './darts';
 import territories from './territories';
 import battlePass from './battlePass';
+import battlePassEditor from './battlePassEditor';
+import clothingReview from './clothingReview';
+import wheelPicker from './wheelPicker';
 import handlingLog from './handlingLog';
 import narutoClones from './narutoClones';
 export default {
@@ -31,6 +34,9 @@ export default {
     darts,
     territories,
     battlePass,
+    battlePassEditor,
+    wheelPicker,
+    clothingReview,
     handlingLog,
     narutoClones,
     getOut: {

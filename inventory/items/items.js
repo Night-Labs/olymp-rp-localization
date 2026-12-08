@@ -53,6 +53,20 @@ export const items = {
             zh: '此徽章仅授予在2026年秋季赛季完成项目通行证的玩家。',
         },
     },
+    winterPassToken2026: {
+        name: {
+            ru: 'Жетон пропуска Зима 2026',
+            ua: 'Жетон перепустки Зима 2026',
+            en: 'Winter 2026 Pass Token',
+            de: 'Winter 2026 Pass-Marke',
+        },
+        desc: {
+            ru: 'Этот жетон выдавался только тем, кто проходил батл пасс на проекте в сезоне Зима 2026.',
+            ua: 'Цей жетон видавався лише тим, хто проходив батл пас на проекті в сезоні Зима 2026.',
+            en: 'This token was given only to those who completed the battle pass on the project during the Winter 2026 season.',
+            de: 'Diese Marke wurde nur an jene vergeben, die den Battle Pass auf dem Projekt in der Saison Winter 2026 abgeschlossen haben.',
+        },
+    },
     heal: {
         name: {
             ua: 'Аптечка',

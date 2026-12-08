@@ -522,6 +522,12 @@ export default {
                 pl: 'Doświadczenie',
                 zh: '经验',
             },
+            statuses: {
+                ru: 'Статусы',
+                ua: 'Статуси',
+                en: 'Statuses',
+                de: 'Status',
+            },
             features: {
                 ru: 'Услуги',
                 ua: 'Послуги',
@@ -1152,6 +1158,18 @@ export default {
         en: "Completely reset the player's achievements and achievement metrics.",
         de: 'Die Erfolge und Achievement-Metriken des Spielers vollständig zurücksetzen.',
         pl: 'Całkowicie zresetuj osiągnięcia i metryki osiągnięć gracza.',
+    },
+    bp_editor: {
+        ru: 'Открыть редактор боевых пропусков: сезоны, награды, даты, проверка на себе.',
+        ua: 'Відкрити редактор бойових перепусток: сезони, нагороди, дати, перевірка на собі.',
+        en: 'Open the battle pass editor: seasons, rewards, dates, trying a season on yourself.',
+        de: 'Den Battle-Pass-Editor öffnen: Saisons, Belohnungen, Zeiträume, Selbsttest.',
+    },
+    wheel_picker: {
+        ru: 'Открыть подбор колёс: все колёса Olymp Design с фильтрами по продаже, кейсам и БП, примерка на машине, в которой вы сидите, добавление в донат-предметы для /bp_editor.',
+        ua: 'Відкрити підбір коліс: усі колеса Olymp Design з фільтрами за продажем, кейсами та БП, примірка на машині, в якій ви сидите, додавання до донат-предметів для /bp_editor.',
+        en: 'Open the wheel picker: every Olymp Design wheel with filters by sale, cases and BP, tried on the car you sit in, made a donate item for /bp_editor.',
+        de: 'Die Felgenauswahl öffnen: alle Olymp-Design-Felgen mit Filtern nach Verkauf, Kisten und BP, Anprobe am Auto, in dem du sitzt, als Spendengegenstand für /bp_editor.',
     },
     bp_state: {
         ru: 'Показать снапшот боевого пропуска игрока: сезон, уровень, XP, тир, прогресс freeXp и список активных задач.',

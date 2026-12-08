@@ -727,6 +727,21 @@ export const cases = {
                 pl: 'Skrzynia z jesiennego Battle Pass. W środku znajdziesz ekskluzywne nagrody Olimpu: unikalne ubrania, skiny broni Snake, animacje taneczne oraz samochody ostatniego poziomu przepustki.',
             },
         },
+
+        winter2026: {
+            name: {
+                ru: 'Зима 2026',
+                ua: 'Зима 2026',
+                en: 'Winter 2026',
+                de: 'Winter 2026',
+            },
+            desc: {
+                ru: 'Кейс из зимнего боевого пропуска. Внутри собраны эксклюзивные награды Олимпа: новогодняя одежда, скины оружия Iced, скины бронежилетов, татуировки, диски, анимации и автомобили последнего уровня пропуска.',
+                ua: 'Кейс із зимового бойового пропуску. Усередині зібрані ексклюзивні нагороди Олімпу: новорічний одяг, скіни зброї Iced, скіни бронежилетів, татуювання, диски, анімації та автомобілі останнього рівня пропуску.',
+                en: 'A case from the winter battle pass. Inside you will find the exclusive rewards of Olymp: Christmas clothing, Iced weapon skins, armour vest skins, tattoos, wheels, animations and the cars of the final pass level.',
+                de: 'Eine Kiste aus dem Winter-Battle-Pass. Darin findest du die exklusiven Belohnungen des Olymps: Weihnachtskleidung, Iced-Waffenskins, Westenskins, Tattoos, Felgen, Animationen und die Autos der letzten Pass-Stufe.',
+            },
+        },
     },
 
     openingDesc: {
