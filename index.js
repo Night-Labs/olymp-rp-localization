@@ -82,6 +82,7 @@ import shootingRange from './shootingRange';
 import prism from './prism';
 import diving from './diving';
 import garbage from './garbage';
+import sorting from './sorting';
 import airCargo from './airCargo';
 import cashCollector from './cashCollector';
 import drivingSchool from './drivingSchool';
@@ -226,6 +227,7 @@ export default {
     shootingRange,
     diving,
     garbage,
+    sorting,
     airCargo,
     cashCollector,
     prism,
