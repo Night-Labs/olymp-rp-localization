@@ -1512,6 +1512,12 @@ export default {
         de: 'Wildschweine auf einen Spieler hetzen: Sie greifen an, bis das Ziel stirbt, und verschwinden dann. Ein Admin verliert Adminmodus und /god.',
         pl: 'Poszczuj gracza dzikami: atakują, dopóki cel nie zginie, potem znikają. Admin traci tryb admina i /god.',
     },
+    graveyard: {
+        ru: 'Ночь на кладбище: /graveyard - тестовый матч в одиночку против волн мертвецов на кладбище Хилл-Вэлли. /graveyard stop - прервать все такие матчи.',
+        ua: 'Ніч на цвинтарі: /graveyard - тестовий матч наодинці проти хвиль мерців на цвинтарі Хілл-Веллі. /graveyard stop - перервати всі такі матчі.',
+        en: 'Graveyard Night: /graveyard - a solo test match against waves of the dead at the Hill Valley cemetery. /graveyard stop - abort every such match.',
+        de: 'Friedhofsnacht: /graveyard - ein Solo-Testmatch gegen Wellen von Toten auf dem Hill-Valley-Friedhof. /graveyard stop - alle solchen Matches abbrechen.',
+    },
     ceba_stop: {
         ru: 'Удалить всех кабанов, натравленных через ceba_attack.',
         ua: 'Видалити всіх кабанів, нацькованих через ceba_attack.',

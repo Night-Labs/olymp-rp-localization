@@ -999,6 +999,10 @@ export default {
                 },
             },
         },
+        // Not in the arena catalog: an admin test match for now (commands/admin/graveyard). Named here for the match menu.
+        graveyardSurvival: {
+            name: { ru: 'Ночь на кладбище', ua: 'Ніч на цвинтарі', en: 'Graveyard Night', de: 'Friedhofsnacht' },
+        },
         // The name is English in every language (owner 2026-11-01).
         insideJob: {
             name: { ru: 'Inside Job', ua: 'Inside Job', en: 'Inside Job', de: 'Inside Job' },
