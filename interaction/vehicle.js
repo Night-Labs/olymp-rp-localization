@@ -1113,6 +1113,18 @@ export const vehicle = {
         de: 'Seil aushaken',
         pl: 'Odczep linę',
     },
+    lumberCrane: {
+        ru: 'Управлять краном',
+        ua: 'Керувати краном',
+        en: 'Work the crane',
+        de: 'Kran bedienen',
+    },
+    'lumberCrane-stop': {
+        ru: 'Сложить кран',
+        ua: 'Скласти кран',
+        en: 'Fold the crane',
+        de: 'Kran einklappen',
+    },
     flatbedWinchStopped: {
         ru: 'Лебёдка не может подтянуть машину, трос отцеплен',
         ua: 'Лебідка не може підтягнути машину, трос відчеплено',

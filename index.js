@@ -129,6 +129,7 @@ import militaryGates from './militaryGates';
 import designEditor from './designEditor';
 import funicular from './funicular';
 import fairground from './fairground';
+import lumber from './lumber';
 import yachts from './yachts';
 import yachtBroker from './yachtBroker';
 import freightTrain from './freightTrain';
@@ -275,6 +276,7 @@ export default {
     designEditor,
     funicular,
     fairground,
+    lumber,
     yachts,
     yachtBroker,
     freightTrain,

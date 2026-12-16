@@ -1,4 +1,22 @@
 export default {
+    lumbercrane: {
+        ru: 'Поставить перед собой тестовый лесовоз с краном-манипулятором.',
+        ua: 'Поставити перед собою тестовий лісовоз із краном-маніпулятором.',
+        en: 'Spawn a test timber truck with the crane in front of you',
+        de: 'Einen Test-Holzlaster mit Kran vor dir erzeugen',
+    },
+    lumberlog: {
+        ru: 'Положить перед собой тестовое полено: pine_l, cedar_top_m и т. п. (порода, _top для верхушки, размер s/m/l).',
+        ua: 'Покласти перед собою тестове поліно: pine_l, cedar_top_m тощо (порода, _top для верхівки, розмір s/m/l).',
+        en: 'Put a test log on the ground in front of you: pine_l, cedar_top_m, ... (species, _top for a top piece, size s/m/l).',
+        de: 'Ein Test-Holzstueck vor dir ablegen: pine_l, cedar_top_m usw. (Holzart, _top fuer die Spitze, Groesse s/m/l).',
+    },
+    lumberclear: {
+        ru: 'Убрать все тестовые лесовозы и бревна.',
+        ua: 'Прибрати всі тестові лісовози та колоди.',
+        en: 'Remove every test timber truck and trunk',
+        de: 'Alle Test-Holzlaster und Stämme entfernen',
+    },
     testbuffs: {
         ru: 'Выдать несколько случайных баффов для проверки вкладки «Эффекты».',
         ua: 'Видати кілька випадкових бафів для перевірки вкладки «Ефекти»',
@@ -46,6 +64,24 @@ export default {
         ua: 'Програти на собі промивання золота з лотком у руках: swirl - промивання, hold - лоток вирівняний, off - прибрати',
         en: 'Play gold panning on yourself with the pan in hand: swirl - washing, hold - pan held level, off - stop',
         de: 'Goldwaschen mit der Pfanne in der Hand an dir selbst abspielen: swirl - waschen, hold - Pfanne ruhig halten, off - beenden',
+    },
+    chainsaw: {
+        ru: 'Проверить бензопилу лесоруба на себе: fell - валит дерево, buck - режет ствол на части, fell_idle / buck_idle - холостой ход, start - заводит, carry - несёт, off - убрать. Второй аргумент - уровень пилы 1-3.',
+        ua: 'Перевірити бензопилу лісоруба на собі: fell - валить дерево, buck - ріже стовбур на частини, fell_idle / buck_idle - холостий хід, start - заводить, carry - несе, off - прибрати. Другий аргумент - рівень пилки 1-3.',
+        en: 'Try the lumberjack chainsaw on yourself: fell - felling, buck - cutting the trunk into pieces, fell_idle / buck_idle - idling, start - pull start, carry - carrying, off - stop. Second argument: saw tier 1-3.',
+        de: 'Die Kettensäge des Holzfällers an dir selbst testen: fell - Baum fällen, buck - Stamm zerteilen, fell_idle / buck_idle - Leerlauf, start - anwerfen, carry - tragen, off - beenden. Zweites Argument: Sägenstufe 1-3.',
+    },
+    fell: {
+        ru: 'Свалить ближайшее дерево лесоруба (до 6 м) от себя.',
+        ua: 'Звалити найближче дерево лісоруба (до 6 м) від себе.',
+        en: 'Fell the nearest lumberjack tree (within 6 m) away from yourself.',
+        de: 'Den naechsten Holzfaellerbaum (bis 6 m) von dir weg faellen.',
+    },
+    fellreset: {
+        ru: 'Поднять все поваленные деревья лесоруба.',
+        ua: 'Підняти всі повалені дерева лісоруба.',
+        en: 'Stand every felled lumberjack tree up again.',
+        de: 'Alle gefaellten Holzfaellerbaeume wieder aufstellen.',
     },
     rod_test: {
         ru: 'Удочка в руках на стойке рыбалки: < > меняют модель удочки. Повторно - убрать.',
