@@ -1573,6 +1573,12 @@ export default {
         de: 'Ein Fahrzeug anhand der Runtime-ID zur Position des Administrators teleportieren.',
         pl: 'Teleportuj pojazd według runtime ID do pozycji administratora.',
     },
+    tp_house: {
+        ru: 'Телепортироваться ко входу в дом по его ID.',
+        ua: 'Телепортуватися до входу в будинок за його ID.',
+        en: 'Teleport to the front door of a house by its ID.',
+        de: 'Zur Haustür eines Hauses anhand seiner ID teleportieren.',
+    },
     tp_closest_animal: {
         ru: 'Телепортировать администратора к ближайшему животному охоты в его измерении.',
         ua: 'Телепортувати адміністратора до найближчої тварини полювання у його вимірі.',
