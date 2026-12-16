@@ -295,6 +295,12 @@ export default {
                 de: 'Gewählte Ecke löschen',
             },
         },
+        pruned: {
+            ru: 'Из двора дома №{{houseId}} убрано предметов вне участка: {{count}}',
+            ua: 'З подвір\'я будинку №{{houseId}} прибрано предметів поза ділянкою: {{count}}',
+            en: 'Props outside the lot removed from the yard of house #{{houseId}}: {{count}}',
+            de: 'Gegenstände außerhalb des Grundstücks aus dem Garten von Haus Nr. {{houseId}} entfernt: {{count}}',
+        },
         clear: {
             command: {
                 ru: 'Очистить двор дома: вся мебель во дворе убирается без возврата денег, оплата редактора двора сбрасывается',
