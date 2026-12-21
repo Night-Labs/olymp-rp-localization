@@ -112,6 +112,8 @@ import bankRobbery from './bankRobbery';
 import factories from './factories';
 import tennis from './tennis';
 import armWrestling from './armWrestling';
+import pool from './pool';
+import monopoly from './monopoly';
 import trade from './trade';
 import battlePass from './battlePass';
 import vehicleInfo from './vehicleInfo';
@@ -130,6 +132,10 @@ import designEditor from './designEditor';
 import funicular from './funicular';
 import fairground from './fairground';
 import lumber from './lumber';
+import sawmillHeadrig from './sawmillHeadrig';
+import sawmillCarpentry from './sawmillCarpentry';
+import sawmillForklift from './sawmillForklift';
+import lumberForest from './lumberForest';
 import yachts from './yachts';
 import yachtBroker from './yachtBroker';
 import freightTrain from './freightTrain';
@@ -262,6 +268,8 @@ export default {
     factories,
     tennis,
     armWrestling,
+    pool,
+    monopoly,
     trade,
     battlePass,
     vehicleInfo,
@@ -277,6 +285,10 @@ export default {
     funicular,
     fairground,
     lumber,
+    sawmillHeadrig,
+    sawmillCarpentry,
+    sawmillForklift,
+    lumberForest,
     yachts,
     yachtBroker,
     freightTrain,

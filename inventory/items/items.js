@@ -1295,6 +1295,20 @@ export const items = {
             pl: 'Przenośne urządzenie do natychmiastowego unieruchamiania elektroniki i systemów bezpieczeństwa. Używane przez przestępców do odcinania zasilania w silnie strzeżonych miejscach. Jednorazowe, wymaga szczególnej ostrożności podczas użytkowania.',
         },
     },
+    chainsaw: {
+        name: {
+            ru: 'Бензопила',
+            ua: 'Бензопила',
+            en: 'Chainsaw',
+            de: 'Kettensäge',
+        },
+        desc: {
+            ru: 'Бензиновая цепная пила лесоруба. Нужна, чтобы валить деревья и распиливать стволы на лесопилке.',
+            ua: 'Бензинова ланцюгова пила лісоруба. Потрібна, щоб валити дерева й розпилювати стовбури на лісопилці.',
+            en: "A lumberjack's petrol chainsaw. Needed to fell trees and saw trunks through for the sawmill.",
+            de: 'Die benzinbetriebene Kettensäge eines Holzfällers. Damit fällst du Bäume und sägst Stämme für das Sägewerk durch.',
+        },
+    },
     gardenTrowel: {
         name: {
             ru: 'Садовая лопатка',

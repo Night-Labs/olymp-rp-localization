@@ -121,4 +121,107 @@ export const operations = {
         de: 'Geschäft #{{index}} wurde wegen Nichtzahlung von Steuern beschlagnahmt',
         pl: 'Biznes #{{index}} został zajęty za niepłacenie podatków',
     },
+    // Bank plans (systems/bank/plan): the key carries the plan / category id (planFee.vip, cashback.food).
+    planFee: {
+        platinum: {
+            ru: 'Плата за тариф Платинум',
+            ua: 'Плата за тариф Платинум',
+            en: 'Platinum plan fee',
+            de: 'Gebühr für den Tarif Platinum',
+        },
+        vip: {
+            ru: 'Плата за тариф VIP',
+            ua: 'Плата за тариф VIP',
+            en: 'VIP plan fee',
+            de: 'Gebühr für den Tarif VIP',
+        },
+    },
+    cashback: {
+        food: {
+            ru: 'Кэшбэк: Еда',
+            ua: 'Кешбек: Їжа',
+            en: 'Cashback: Food',
+            de: 'Cashback: Essen',
+        },
+        fuel: {
+            ru: 'Кэшбэк: Топливо',
+            ua: 'Кешбек: Пальне',
+            en: 'Cashback: Fuel',
+            de: 'Cashback: Kraftstoff',
+        },
+        style: {
+            ru: 'Кэшбэк: Стиль',
+            ua: 'Кешбек: Стиль',
+            en: 'Cashback: Style',
+            de: 'Cashback: Mode',
+        },
+        weapons: {
+            ru: 'Кэшбэк: Оружие',
+            ua: 'Кешбек: Зброя',
+            en: 'Cashback: Weapons',
+            de: 'Cashback: Waffen',
+        },
+        auto: {
+            ru: 'Кэшбэк: Авто',
+            ua: 'Кешбек: Авто',
+            en: 'Cashback: Auto',
+            de: 'Cashback: Auto',
+        },
+        home: {
+            ru: 'Кэшбэк: Дом',
+            ua: 'Кешбек: Дім',
+            en: 'Cashback: Home',
+            de: 'Cashback: Zuhause',
+        },
+        leisure: {
+            ru: 'Кэшбэк: Досуг',
+            ua: 'Кешбек: Дозвілля',
+            en: 'Cashback: Leisure',
+            de: 'Cashback: Freizeit',
+        },
+    },
+    cashbackReturned: {
+        food: {
+            ru: 'Возврат кэшбэка: Еда',
+            ua: 'Повернення кешбеку: Їжа',
+            en: 'Cashback returned: Food',
+            de: 'Cashback zurückgebucht: Essen',
+        },
+        fuel: {
+            ru: 'Возврат кэшбэка: Топливо',
+            ua: 'Повернення кешбеку: Пальне',
+            en: 'Cashback returned: Fuel',
+            de: 'Cashback zurückgebucht: Kraftstoff',
+        },
+        style: {
+            ru: 'Возврат кэшбэка: Стиль',
+            ua: 'Повернення кешбеку: Стиль',
+            en: 'Cashback returned: Style',
+            de: 'Cashback zurückgebucht: Mode',
+        },
+        weapons: {
+            ru: 'Возврат кэшбэка: Оружие',
+            ua: 'Повернення кешбеку: Зброя',
+            en: 'Cashback returned: Weapons',
+            de: 'Cashback zurückgebucht: Waffen',
+        },
+        auto: {
+            ru: 'Возврат кэшбэка: Авто',
+            ua: 'Повернення кешбеку: Авто',
+            en: 'Cashback returned: Auto',
+            de: 'Cashback zurückgebucht: Auto',
+        },
+        home: {
+            ru: 'Возврат кэшбэка: Дом',
+            ua: 'Повернення кешбеку: Дім',
+            en: 'Cashback returned: Home',
+            de: 'Cashback zurückgebucht: Zuhause',
+        },
+        leisure: {
+            ru: 'Возврат кэшбэка: Досуг',
+            ua: 'Повернення кешбеку: Дозвілля',
+            en: 'Cashback returned: Leisure',
+            de: 'Cashback zurückgebucht: Freizeit',
+        },
+    },
 };

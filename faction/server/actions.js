@@ -190,6 +190,13 @@ export default {
         zh: '这个人最近献血了',
     },
 
+    checkupNotCounted: {
+        ru: 'Этого человека недавно осматривали, осмотр не засчитан в задания',
+        ua: 'Цю людину нещодавно оглядали, огляд не зараховано в завдання',
+        en: 'This person was examined recently, the checkup does not count towards tasks',
+        de: 'Diese Person wurde kürzlich untersucht, die Untersuchung zählt nicht für Aufgaben',
+    },
+
     //
     robMoney: {
         ru: 'Ограбить',

@@ -98,9 +98,25 @@ export default {
             de: 'Thema: {{theme}}\n\nFrage: {{question}}\n\nAntwortmöglichkeiten:\n{{answers}}\n\nWählen Sie die richtige Antwort.',
             pl: 'Temat: {{theme}}\n\nPytanie: {{question}}\n\nOpcje odpowiedzi:\n{{answers}}\n\nWybierz prawidłową odpowiedź.',
         },
+
+        // Theory and the test moved to the class room computers
+        goToComputer: {
+            ru: 'Здравствуй, {{name}}! Я твой экзаменатор, категория {{category}}.\n\nСадись за любой свободный компьютер в классе. Там прочитаешь теорию: общие правила и темы своей категории. Когда будешь готов, начни тест прямо на экране.\n\nСдашь тест - можно сразу переходить к практике. Удачи!',
+            ua: 'Вітаю, {{name}}! Я твій екзаменатор, категорія {{category}}.\n\nСідай за будь-який вільний комп\'ютер у класі. Там прочитаєш теорію: загальні правила і теми своєї категорії. Коли будеш готовий, почни тест прямо на екрані.\n\nСкладеш тест - можна одразу переходити до практики. Успіхів!',
+            en: 'Hello, {{name}}! I am your examiner, category {{category}}.\n\nSit down at any free computer in the class room. There you can read the theory: the general rules and the topics of your category. When you are ready, start the test right on the screen.\n\nPass the test and you can go straight to the practice. Good luck!',
+            de: 'Hallo, {{name}}! Ich bin dein Prüfer, Kategorie {{category}}.\n\nSetz dich an einen freien Computer im Klassenraum. Dort liest du die Theorie: die allgemeinen Regeln und die Themen deiner Kategorie. Wenn du bereit bist, starte den Test direkt am Bildschirm.\n\nBestehst du den Test, geht es direkt zur Praxis. Viel Erfolg!',
+        },
     },
 
     buttons: {
+        // OK
+        ok: {
+            ru: 'Хорошо',
+            ua: 'Добре',
+            en: 'OK',
+            de: 'Okay',
+        },
+
         // I back soon
         iBackSoon: {
             ru: 'Понятно, скоро вернусь.',

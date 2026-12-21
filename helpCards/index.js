@@ -400,6 +400,62 @@ export default {
             pl: 'Stacje paliw są w "Nawigatorze". Kanister kupisz na stacjach i w sklepach 24/7, a wlejesz go przez menu interakcji z autem.',
         },
     },
+    drivingEngine: {
+        title: {
+            ru: 'Заведите двигатель',
+            ua: 'Заведіть двигун',
+            en: 'Start the engine',
+            de: 'Starte den Motor',
+        },
+        text: {
+            ru: 'Нажмите {{engine}}, чтобы завести двигатель, и можно трогаться.',
+            ua: 'Натисніть {{engine}}, щоб завести двигун, і можна рушати.',
+            en: 'Press {{engine}} to start the engine, then you can drive off.',
+            de: 'Drücke {{engine}}, um den Motor zu starten, dann kannst du losfahren.',
+        },
+    },
+    drivingCruise: {
+        title: {
+            ru: 'Круиз-контроль',
+            ua: 'Круїз-контроль',
+            en: 'Cruise control',
+            de: 'Tempomat',
+        },
+        text: {
+            ru: '{{cruiseControl}} включает круиз-контроль: машина сама держит текущую скорость. Зажмите газ, чтобы ускориться, или тормоз, чтобы замедлиться: когда отпустите, круиз запомнит новую скорость.',
+            ua: '{{cruiseControl}} вмикає круїз-контроль: машина сама тримає поточну швидкість. Затисніть газ, щоб прискоритися, або гальмо, щоб сповільнитися: коли відпустите, круїз запам\'ятає нову швидкість.',
+            en: '{{cruiseControl}} turns on cruise control: the vehicle holds its current speed by itself. Hold the throttle to speed up or the brake to slow down: when you let go, cruise control keeps the new speed.',
+            de: '{{cruiseControl}} schaltet den Tempomat ein: das Fahrzeug hält die aktuelle Geschwindigkeit selbst. Halte Gas zum Beschleunigen oder die Bremse zum Verlangsamen: lässt du los, übernimmt der Tempomat die neue Geschwindigkeit.',
+        },
+    },
+    drivingTrailerDetach: {
+        title: {
+            ru: 'Отцепить прицеп',
+            ua: 'Відчепити причіп',
+            en: 'Unhitch the trailer',
+            de: 'Auflieger abkuppeln',
+        },
+        text: {
+            ru: 'Встаньте и зажмите {{detach}}: прицеп отцепится. Короткое нажатие {{detach}} только переключает фары.',
+            ua: 'Зупиніться й затисніть {{detach}}: причіп відчепиться. Коротке натискання {{detach}} лише перемикає фари.',
+            en: 'Stop and hold {{detach}}: the trailer comes off. A short press of {{detach}} only switches the headlights.',
+            de: 'Halte an und halte {{detach}} gedrückt: der Auflieger wird abgekuppelt. Kurz {{detach}} drücken schaltet nur die Scheinwerfer.',
+        },
+    },
+    drivingPlaneGear: {
+        title: {
+            ru: 'Шасси и меню взаимодействия',
+            ua: 'Шасі та меню взаємодії',
+            en: 'Landing gear and interaction menu',
+            de: 'Fahrwerk und Interaktionsmenü',
+        },
+        text: {
+            ru: 'В самолёте у них одна клавиша. Короткое нажатие {{interaction.self}} открывает меню взаимодействия, а если удерживать {{interaction.self}}, шасси убираются или выпускаются. После взлёта уберите шасси, перед посадкой выпустите их снова.',
+            ua: 'У літаку в них одна клавіша. Коротке натискання {{interaction.self}} відкриває меню взаємодії, а якщо утримувати {{interaction.self}}, шасі прибираються або випускаються. Після зльоту приберіть шасі, перед посадкою випустіть їх знову.',
+            en: 'In a plane they share one key. A short press of {{interaction.self}} opens the interaction menu, and holding {{interaction.self}} raises or lowers the landing gear. Raise the gear after take-off and lower it again before landing.',
+            de: 'Im Flugzeug teilen sie sich eine Taste. Kurz {{interaction.self}} drücken öffnet das Interaktionsmenü, {{interaction.self}} gedrückt halten fährt das Fahrwerk ein oder aus. Fahr das Fahrwerk nach dem Start ein und vor der Landung wieder aus.',
+        },
+    },
     licenseB: {
         title: {
             ru: 'Права категории B',

@@ -155,6 +155,12 @@ export default {
             de: 'Gruppe 6 Geldbote',
             pl: 'Konwojent Gruppe 6',
         },
+        lumber: {
+            ru: 'Лесоруб',
+            ua: 'Лісоруб',
+            en: 'Lumberjack',
+            de: 'Holzfäller',
+        },
     },
     youAlreadyWorking: {
         ru: 'Вы уже работаете на другой работе, для начала увольтесь с неё',

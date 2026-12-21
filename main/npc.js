@@ -261,6 +261,12 @@ export const npc = {
             en: 'Plant Foreman',
             de: 'Hallenmeister',
         },
+        lumberForeman: {
+            ru: 'Бригадир лесопилки',
+            ua: 'Бригадир лісопилки',
+            en: 'Sawmill Foreman',
+            de: 'Sägewerksvorarbeiter',
+        },
         melissa: {
             ru: 'Мелисса',
             ua: 'Мелісса',

@@ -9,18 +9,18 @@ export default {
             pl: 'Zarządzanie osobistym pojazdem',
         },
         desc: {
-            ru: 'Основное управление личным транспортом осуществляется через Телефон > Транспорт, здесь вы можете заспавнить/убрать, доставить к себе, посмотреть статус и характеристики вашего Т/C.',
-            ua: 'Основне управління особистим транспортом здійснюється через Телефон > Транспорт, тут ви можете заспавнити/прибрати, доставити до себе, подивитися статус і характеристики вашого Т/З.',
-            en: 'Primary management of personal vehicles is done via Phone > Transport. Here you can spawn/despawn, deliver to yourself, and view the status and characteristics of your vehicle.',
-            de: 'Die Hauptverwaltung persönlicher Fahrzeuge erfolgt über Telefon > Transport. Hier können Sie Ihr Fahrzeug spawnen/entfernen, zu sich liefern lassen und den Status sowie die Eigenschaften Ihres Fahrzeugs einsehen.',
-            pl: 'Główne zarządzanie osobistym pojazdem odbywa się poprzez Telefon > Transport. Tutaj możesz pojawić/usunąć, dostarczyć do siebie, sprawdzić status i charakterystyki swojego pojazdu.',
+            ru: 'Личный транспорт управляется через Телефон > Транспорт: там можно доставить машину к себе, восстановить её, посмотреть состояние и характеристики. Там же пульт: двигатель, замки, багажник, фары и сигнал.',
+            ua: 'Особистий транспорт керується через Телефон > Транспорт: там можна доставити машину до себе, відновити її, подивитися стан і характеристики. Там же пульт: двигун, замки, багажник, фари і сигнал.',
+            en: 'Personal vehicles are managed via Phone > Vehicles: have a vehicle delivered to you, restore it, check its condition and specs. It also has a remote: engine, locks, trunk, lights and horn.',
+            de: 'Eigene Fahrzeuge verwaltest du über Telefon > Fahrzeuge: Fahrzeug zu dir liefern lassen, wiederherstellen, Zustand und Werte ansehen. Dort gibt es auch eine Fernbedienung: Motor, Schlösser, Kofferraum, Licht und Hupe.',
+            pl: 'Pojazdami osobistymi zarządzasz przez Telefon > Pojazdy: dostawa pojazdu do ciebie, przywrócenie, stan i parametry. Jest tam też pilot: silnik, zamki, bagażnik, światła i klakson.',
         },
         question: {
-            ru: 'Как управлять Т/С ?',
-            ua: 'Як керувати Т/З ?',
-            en: 'How to manage a vehicle?',
-            de: 'Wie verwaltet man ein Fahrzeug?',
-            pl: 'Jak zarządzać pojazdem?',
+            ru: 'Через что управлять личным транспортом?',
+            ua: 'Через що керувати особистим транспортом?',
+            en: 'What do you use to manage your personal vehicles?',
+            de: 'Womit verwaltest du deine eigenen Fahrzeuge?',
+            pl: 'Czym zarządzasz swoimi pojazdami?',
         },
         answers: {
             A: {
@@ -33,9 +33,9 @@ export default {
             B: {
                 ru: 'Через Телефон > Транспорт',
                 ua: 'Через Телефон > Транспорт',
-                en: 'Via Phone > Transport',
-                de: 'Über Telefon > Transport',
-                pl: 'Przez Telefon > Transport',
+                en: 'Via Phone > Vehicles',
+                de: 'Über Telefon > Fahrzeuge',
+                pl: 'Przez Telefon > Pojazdy',
             },
             C: {
                 ru: 'Через команды',
@@ -481,8 +481,8 @@ export default {
                 ru: 'Через Телефон > Транспорт',
                 ua: 'Через Телефон > Транспорт',
                 en: 'Through Phone > Transport',
-                de: 'Über Telefon > Transport',
-                pl: 'Przez Telefon > Transport',
+                de: 'Über Telefon > Fahrzeuge',
+                pl: 'Przez Telefon > Pojazdy',
             },
             D: {
                 ru: 'Через меню сервера',

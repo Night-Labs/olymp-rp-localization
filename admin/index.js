@@ -11,6 +11,8 @@ import objectPlacementBan from './objectPlacementBan';
 import musicPlayer from './musicPlayer';
 import transferLimit from './transferLimit';
 import darts from './darts';
+import pool from './pool';
+import monopoly from './monopoly';
 import territories from './territories';
 import battlePass from './battlePass';
 import battlePassEditor from './battlePassEditor';
@@ -32,6 +34,8 @@ export default {
     musicPlayer,
     transferLimit,
     darts,
+    pool,
+    monopoly,
     territories,
     battlePass,
     battlePassEditor,

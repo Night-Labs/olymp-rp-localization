@@ -1759,6 +1759,12 @@ export default {
             de: 'Billardtisch',
             pl: 'Stół bilardowy',
         },
+        monopolyBox: {
+            ru: 'Настольная игра Монополия',
+            ua: 'Настільна гра Монополія',
+            en: 'Monopoly Board Game',
+            de: 'Brettspiel Monopoly',
+        },
         sculptedWoodCoffeeTable2: {
             ru: 'Резной деревянный журнальный столик 2',
             ua: "Різьблений дерев'яний журнальний столик 2",

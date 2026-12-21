@@ -13,6 +13,24 @@ export default {
         de: 'Absolvieren Sie die Route, ohne die Anforderungen an die Fahrzeugführung zu verletzen',
         pl: 'Pokonaj trasę, nie naruszając wymagań dotyczących prowadzenia pojazdu',
     },
+    hitchTrailer: {
+        ru: 'Прицепите прицеп',
+        ua: 'Причепіть причіп',
+        en: 'Hitch the trailer',
+        de: 'Kupple den Auflieger an',
+    },
+    detachTrailer: {
+        ru: 'Отцепите прицеп в разметке',
+        ua: 'Відчепіть причіп у розмітці',
+        en: 'Unhitch the trailer in the box',
+        de: 'Kupple den Auflieger in der Markierung ab',
+    },
+    climb: {
+        ru: 'Наберите высоту, м',
+        ua: 'Наберіть висоту, м',
+        en: 'Climb, m',
+        de: 'Steig auf, m',
+    },
     rules: {
         trafficRules: {
             ru: 'Не нарушайте правила дорожного движения',

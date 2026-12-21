@@ -395,6 +395,18 @@ export default {
                 de: 'Wasserkocher: heißer Tee.',
             },
         },
+        pool: {
+            ru: 'Бильярдный стол для игры: E - восьмёрка, девятка и другие, одному или вдвоём. Нужно свободное место вокруг.',
+            ua: "Більярдний стіл для гри: E - вісімка, дев'ятка та інші, самому або удвох. Потрібне вільне місце навколо.",
+            en: 'A pool table you can play on: E for 8-ball, 9-ball and more, alone or against someone. Needs free room around it.',
+            de: 'Ein bespielbarer Billardtisch: E für 8-Ball, 9-Ball und mehr, allein oder gegen jemanden. Braucht freien Platz rundum.',
+        },
+        monopoly: {
+            ru: 'Монополия на 2-5 игроков: E - собрать лобби с теми, кто в доме, на деньги или бесплатно.',
+            ua: 'Монополія на 2-5 гравців: E - зібрати лобі з тими, хто в будинку, на гроші або безкоштовно.',
+            en: 'Monopoly for 2-5 players: E gathers a lobby with whoever is in the house, for money or for free.',
+            de: 'Monopoly für 2-5 Spieler: E sammelt eine Lobby mit allen im Haus, um Geld oder kostenlos.',
+        },
     },
     // The sides of the editor, the rail at the left of the bottom panel.
     modes: {
@@ -536,6 +548,54 @@ export default {
         garage: { ru: 'Гараж', ua: 'Гараж', en: 'Garage', de: 'Garage' },
         utility: { ru: 'Хозяйство', ua: 'Господарство', en: 'Utility', de: 'Nutzbereich' },
         holiday: { ru: 'Праздники', ua: 'Свята', en: 'Holidays', de: 'Feiertage' },
+    },
+    // A piece that needs free room around it (catalogue clearance: the pool table): said where it is let go without it, before
+    // E plays it, and when the save is refused for it.
+    clearance: {
+        wall: {
+            ru: 'Стена слишком близко: бильярдному столу нужно {{around}} м свободного пола с каждой стороны',
+            ua: 'Стіна занадто близько: більярдному столу потрібно {{around}} м вільної підлоги з кожного боку',
+            en: 'A wall is too close: the pool table needs {{around}} m of free floor on every side',
+            de: 'Eine Wand ist zu nah: der Billardtisch braucht {{around}} m freien Boden auf jeder Seite',
+        },
+        object: {
+            ru: 'Мебель стоит слишком близко: бильярдному столу нужно {{around}} м свободного пола с каждой стороны',
+            ua: 'Меблі стоять занадто близько: більярдному столу потрібно {{around}} м вільної підлоги з кожного боку',
+            en: 'Furniture stands too close: the pool table needs {{around}} m of free floor on every side',
+            de: 'Möbel stehen zu nah: der Billardtisch braucht {{around}} m freien Boden auf jeder Seite',
+        },
+        fixture: {
+            ru: 'Что-то стоит слишком близко: бильярдному столу нужно {{around}} м свободного пола с каждой стороны',
+            ua: 'Щось стоїть занадто близько: більярдному столу потрібно {{around}} м вільної підлоги з кожного боку',
+            en: 'Something stands too close: the pool table needs {{around}} m of free floor on every side',
+            de: 'Etwas steht zu nah: der Billardtisch braucht {{around}} m freien Boden auf jeder Seite',
+        },
+        floor: {
+            ru: 'Пол обрывается или уходит вниз ближе {{around}} м от бильярдного стола',
+            ua: 'Підлога обривається або йде вниз ближче {{around}} м від більярдного столу',
+            en: 'The floor ends or drops within {{around}} m of the pool table',
+            de: 'Der Boden endet oder fällt ab, näher als {{around}} m am Billardtisch',
+        },
+        ceiling: {
+            ru: 'Потолок слишком низкий: над бильярдным столом нужно от {{ceiling}} м',
+            ua: 'Стеля занадто низька: над більярдним столом потрібно від {{ceiling}} м',
+            en: 'The ceiling is too low: the pool table needs at least {{ceiling}} m',
+            de: 'Die Decke ist zu niedrig: der Billardtisch braucht mindestens {{ceiling}} m',
+        },
+        // The finish button while a pool table of the layout is still loading.
+        loading: {
+            ru: 'Обстановка ещё загружается, попробуй сохранить через секунду',
+            ua: 'Обстановка ще завантажується, спробуй зберегти за секунду',
+            en: 'The layout is still loading, try saving again in a moment',
+            de: 'Die Einrichtung lädt noch, versuch es gleich noch einmal',
+        },
+        // The finish button while a pool table of the layout lacks its room; {{reason}}: one of the lines above.
+        save: {
+            ru: 'Изменения не сохранить, пока бильярдный стол стоит без места вокруг. {{reason}}. Передвинь стол или убери его, тогда можно будет сохранить',
+            ua: 'Зміни не зберегти, доки більярдний стіл стоїть без місця навколо. {{reason}}. Пересунь стіл або прибери його, тоді можна буде зберегти',
+            en: 'Changes cannot be saved while the pool table has no room around it. {{reason}}. Move the table or put it away, then save',
+            de: 'Die Änderungen lassen sich nicht speichern, solange der Billardtisch keinen Platz um sich hat. {{reason}}. Verschiebe den Tisch oder räume ihn weg, dann speichern',
+        },
     },
     // The selected hinged door: its hinges to the other jamb; a door away from a doorway snaps into one.
     door: {
