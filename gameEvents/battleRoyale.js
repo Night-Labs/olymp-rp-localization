@@ -241,6 +241,24 @@ export default {
                 de: 'Du brauchst die Schlüsselkarte der Villa',
                 pl: 'Potrzebujesz karty-klucza do posiadłości',
             },
+            estate: {
+                ru: 'Нужна ключ-карта от бункера',
+                ua: 'Потрібна ключ-картка від бункера',
+                en: 'You need the bunker keycard',
+                de: 'Du brauchst die Schlüsselkarte des Bunkers',
+            },
+        },
+        tryBarrier: {
+            ru: 'Открыть створки',
+            ua: 'Відчинити стулки',
+            en: 'Open the cellar doors',
+            de: 'Kellertüren öffnen',
+        },
+        barrierLocked: {
+            ru: 'Створки заперты изнутри, но дерево старое и слабое',
+            ua: 'Стулки замкнені зсередини, але дерево старе й слабке',
+            en: 'The doors are locked from inside, but the wood is old and weak',
+            de: 'Die Türen sind von innen verriegelt, aber das Holz ist alt und morsch',
         },
         opened: {
             ru: 'Комната открыта',

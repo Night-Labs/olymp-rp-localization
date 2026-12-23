@@ -208,6 +208,20 @@ export default {
             pl: 'Otwiera zamknięty pokój w hangarze przy pasie startowym. Klucz zostaje w zamku, a pokój otwiera się dla wszystkich.',
         },
     },
+    keyEstate: {
+        name: {
+            ru: 'Ключ-карта от бункера',
+            ua: 'Ключ-картка від бункера',
+            en: 'Bunker keycard',
+            de: 'Schlüsselkarte des Bunkers',
+        },
+        desc: {
+            ru: 'Открывает стальную дверь бункера под особняком. Вход в подвал закрыт деревянными створками. Карта остаётся в замке, а бункер открывается для всех.',
+            ua: 'Відчиняє сталеві двері бункера під особняком. Вхід у підвал закритий дерев\'яними стулками. Картка лишається в замку, а бункер відчиняється для всіх.',
+            en: 'Opens the steel door of the bunker under the mansion. Wooden cellar doors cover the way down. The card stays in the lock, and the bunker opens for everyone.',
+            de: 'Öffnet die Stahltür des Bunkers unter der Villa. Hölzerne Kellertüren versperren den Weg nach unten. Die Karte bleibt im Schloss, und der Bunker ist für alle offen.',
+        },
+    },
     keyMansion: {
         name: {
             ru: 'Ключ-карта от поместья',
