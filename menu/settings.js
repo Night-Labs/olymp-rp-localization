@@ -111,6 +111,12 @@ export const settings = {
             de: 'Kamera',
             pl: 'Aparat',
         },
+        filmStudio: {
+            ru: 'Киностудия',
+            ua: 'Кіностудія',
+            en: 'Film studio',
+            de: 'Filmstudio',
+        },
         drone: {
             ru: 'Дрон',
             ua: 'Дрон',

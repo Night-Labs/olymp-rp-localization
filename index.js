@@ -77,6 +77,7 @@ import drone from './drone';
 import tanks from './tanks';
 import insideJob from './insideJob';
 import photoCamera from './photoCamera';
+import filmStudio from './filmStudio';
 import elevators from './elevators';
 import shootingRange from './shootingRange';
 import prism from './prism';
@@ -222,6 +223,7 @@ export default {
     tanks,
     insideJob,
     photoCamera,
+    filmStudio,
     elevators,
     shootingRange,
     diving,
