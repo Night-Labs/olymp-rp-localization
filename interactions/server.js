@@ -228,6 +228,12 @@ export const server = {
         pl: 'Aby rozpocząć trening z hantlami, naciśnij',
         zh: '要开始哑铃训练，请按',
     },
+    sortingBelt: {
+        ru: 'Чтобы встать к конвейеру',
+        ua: 'Щоб стати до конвеєра',
+        en: 'To step up to the conveyor',
+        de: 'Um ans Förderband zu treten',
+    },
     cashCollectorLoad: {
         ru: 'Чтобы загрузить броневик деньгами',
         ua: 'Щоб завантажити броньовик грошима',

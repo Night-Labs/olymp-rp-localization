@@ -859,6 +859,12 @@ export const settings = {
         de: 'Zeigt Tippkarten beim ersten Kontakt mit einer Servermechanik an',
         pl: 'Pokazuje karty z poradami przy pierwszym zetknięciu z mechaniką serwera',
     },
+    showWaypointMarkerDesc: {
+        ru: 'Показывает метку с карты прямо в мире и расстояние до неё. Метка на значке карты показывает сам значок',
+        ua: 'Показує мітку з мапи просто у світі та відстань до неї. Мітка на значку мапи показує сам значок',
+        en: 'Shows your map waypoint in the world with the distance to it. A waypoint on a map icon shows that icon',
+        de: 'Zeigt deinen Kartenwegpunkt direkt in der Welt mit der Entfernung dazu. Ein Wegpunkt auf einem Kartensymbol zeigt dieses Symbol',
+    },
     showQuestMarkersDesc: {
         ru: 'Показывает метку и маршрут к текущей цели квеста на карте. Когда они выключены, маршрут можно проложить в меню квестов',
         ua: 'Показує мітку та маршрут до поточної цілі квесту на мапі. Коли вони вимкнені, маршрут можна прокласти в меню квестів',
@@ -1110,6 +1116,12 @@ export const settings = {
         en: 'Show newcomer tips',
         de: 'Tipps für Neulinge anzeigen',
         pl: 'Pokaż porady dla nowych graczy',
+    },
+    showWaypointMarker: {
+        ru: 'Показывать метку в мире',
+        ua: 'Показувати мітку у світі',
+        en: 'Show waypoint in the world',
+        de: 'Wegpunkt in der Welt anzeigen',
     },
     showQuestMarkers: {
         ru: 'Показывать метки квестов',

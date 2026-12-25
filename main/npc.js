@@ -255,6 +255,12 @@ export const npc = {
             de: 'Schichtleiter',
             pl: 'Brygadzista',
         },
+        sortingForeman: {
+            ru: 'Мастер цеха',
+            ua: 'Майстер цеху',
+            en: 'Plant Foreman',
+            de: 'Hallenmeister',
+        },
         melissa: {
             ru: 'Мелисса',
             ua: 'Мелісса',
