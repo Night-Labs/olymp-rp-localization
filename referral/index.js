@@ -8,10 +8,10 @@ export default {
         zh: '转诊制度',
     },
     desc: {
-        ru: 'Зови друзей, чтобы играть, ведь вместе не только веселее, но и выгоднее!',
-        ua: 'Клич друзів, щоб грати, адже разом не тільки веселіше, а й вигідніше!',
-        en: "Invite friends to play, because together it's not only more fun but also more profitable!",
-        de: 'Lade Freunde zum Spielen ein, denn zusammen macht es nicht nur mehr Spaß, sondern ist auch profitabler!',
+        ru: 'Зови друзей и получай бонусы, ведь играть вместе не только веселее, а ещё и выгоднее!',
+        ua: 'Клич друзів і отримуй бонуси, адже грати разом не тільки веселіше, а ще й вигідніше!',
+        en: 'Invite friends and get bonuses, because playing together is not only more fun but also more rewarding!',
+        de: 'Lade Freunde ein und erhalte Boni, denn zusammen zu spielen macht nicht nur mehr Spaß, sondern lohnt sich auch mehr!',
         pl: 'Zapraszaj przyjaciół do gry, bo razem jest nie tylko weselej, ale i bardziej opłacalnie!',
         zh: '邀请你的朋友！',
     },
@@ -201,6 +201,114 @@ export default {
         ua: 'Запрошуйте гравців за своїм кодом: коли запрошений гравець досягне <span style="color: var(--primary)">{{level}} рівня</span>, ви отримаєте {{coin:yourAward}}, а з кожного його донату - ще {{coin:percent}}',
         en: 'Invite players with your code: when an invited player reaches <span style="color: var(--primary)">level {{level}}</span>, you get {{coin:yourAward}}, plus {{coin:percent}} of every donation they make',
         de: 'Laden Sie Spieler mit Ihrem Code ein: Erreicht ein eingeladener Spieler <span style="color: var(--primary)">Level {{level}}</span>, bekommen Sie {{coin:yourAward}} und dazu {{coin:percent}} von jeder seiner Spenden',
+    },
+
+    // The reward ladder (Referral/components/Rewards.vue)
+    rewards: {
+        title: {
+            ru: 'Награды за рефералов',
+            ua: 'Нагороди за рефералів',
+            en: 'Referral rewards',
+            de: 'Empfehlungsprämien',
+        },
+        reached: {
+            ru: 'Достигли {{level}} уровня',
+            ua: 'Досягли {{level}} рівня',
+            en: 'Reached level {{level}}',
+            de: 'Level {{level}} erreicht',
+        },
+        description: {
+            ru: 'Получайте дополнительные эксклюзивные награды, когда определённое количество ваших рефералов достигнет <span style="color: var(--primary)">{{level}} уровня</span>',
+            ua: 'Отримуйте додаткові ексклюзивні нагороди, коли певна кількість ваших рефералів досягне <span style="color: var(--primary)">{{level}} рівня</span>',
+            en: 'Get extra exclusive rewards when a certain number of your referrals reach <span style="color: var(--primary)">level {{level}}</span>',
+            de: 'Erhalten Sie zusätzliche exklusive Belohnungen, wenn eine bestimmte Anzahl Ihrer Empfehlungen <span style="color: var(--primary)">Level {{level}}</span> erreicht',
+        },
+        available: {
+            ru: 'Доступно',
+            ua: 'Доступно',
+            en: 'Available',
+            de: 'Verfügbar',
+        },
+        received: {
+            ru: 'Получено',
+            ua: 'Отримано',
+            en: 'Received',
+            de: 'Erhalten',
+        },
+        unavailable: {
+            ru: 'Недоступно',
+            ua: 'Недоступно',
+            en: 'Unavailable',
+            de: 'Nicht verfügbar',
+        },
+        savedToWarehouse: {
+            ru: 'Награда отложена в донат инвентарь',
+            ua: 'Нагороду відкладено в донат інвентар',
+            en: 'The reward was saved to the donate inventory',
+            de: 'Die Belohnung liegt im Donate-Inventar',
+        },
+        kinds: {
+            vehicles: {
+                ru: 'Транспорт',
+                ua: 'Транспорт',
+                en: 'Vehicle',
+                de: 'Fahrzeug',
+            },
+            currency: {
+                ru: 'Деньги',
+                ua: 'Гроші',
+                en: 'Money',
+                de: 'Geld',
+            },
+            donate: {
+                ru: 'Донат-валюта',
+                ua: 'Донат-валюта',
+                en: 'Donate currency',
+                de: 'Donate-Währung',
+            },
+            cases: {
+                ru: 'Кейс',
+                ua: 'Кейс',
+                en: 'Case',
+                de: 'Kiste',
+            },
+            statuses: {
+                ru: 'Статус',
+                ua: 'Статус',
+                en: 'Status',
+                de: 'Status',
+            },
+            tuning: {
+                ru: 'Тюнинг',
+                ua: 'Тюнінг',
+                en: 'Tuning',
+                de: 'Tuning',
+            },
+            skins: {
+                ru: 'Скин',
+                ua: 'Скін',
+                en: 'Skin',
+                de: 'Skin',
+            },
+            animations: {
+                ru: 'Анимация',
+                ua: 'Анімація',
+                en: 'Animation',
+                de: 'Animation',
+            },
+            items: {
+                ru: 'Предмет',
+                ua: 'Предмет',
+                en: 'Item',
+                de: 'Gegenstand',
+            },
+            chips: {
+                ru: 'Фишки казино',
+                ua: 'Фішки казино',
+                en: 'Casino chips',
+                de: 'Casino-Chips',
+            },
+        },
     },
 
     //

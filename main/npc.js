@@ -466,8 +466,20 @@ export const npc = {
             en: 'Kevin',
             de: 'Kevin',
         },
+        beverly: {
+            ru: 'Беверли',
+            ua: 'Беверлі',
+            en: 'Beverly',
+            de: 'Beverly',
+        },
     },
     roles: {
+        filmDirector: {
+            ru: 'Кинорежиссёр',
+            ua: 'Кінорежисер',
+            en: 'Film Director',
+            de: 'Filmregisseur',
+        },
         priest: {
             ru: 'Священник',
             ua: 'Священник',
