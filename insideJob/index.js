@@ -3,16 +3,21 @@
  * language (owner 2026-11-01). Colours are said out loud at meetings, so every colour has a name in every language.
  */
 import { gamesLab } from './gamesLab';
+import { gamesStation } from './gamesStation';
 import { gamesLong } from './gamesLong';
 import { screens } from './screens';
 import { server } from './server';
+import { bots } from './bots';
 
 export default {
     // The task minigames (16.7) and their frame, the fix and security screens (16.6, 16.8, 16.9), the server's texts.
     gamesLab,
+    gamesStation,
     gamesLong,
     screens,
     server,
+    // The AI players of a test match.
+    bots,
 
     name: { ru: 'Inside Job', ua: 'Inside Job', en: 'Inside Job', de: 'Inside Job' },
 
@@ -69,10 +74,10 @@ export default {
         courier: {
             name: { ru: 'Курьер', ua: "Кур'єр", en: 'Courier', de: 'Kurier' },
             ability: {
-                ru: 'Носит грузы быстрее и видит их на плане',
-                ua: 'Носить вантажі швидше й бачить їх на плані',
-                en: 'Carries faster and sees every load on the plan',
-                de: 'Trägt schneller und sieht jede Fracht auf dem Plan',
+                ru: 'Носит грузы быстрее и видит их на карте',
+                ua: 'Носить вантажі швидше й бачить їх на карті',
+                en: 'Carries faster and sees every load on the map',
+                de: 'Trägt schneller und sieht jede Fracht auf der Karte',
             },
         },
         forger: {
@@ -124,6 +129,15 @@ export default {
         guardPost: { ru: 'Пост охраны', ua: 'Пост охорони', en: 'Guard Post', de: 'Wachposten' },
         checkpoint: { ru: 'Проходная', ua: 'Прохідна', en: 'Checkpoint', de: 'Zugangskontrolle' },
         ventilation: { ru: 'Вентиляционная', ua: 'Вентиляційна', en: 'Ventilation', de: 'Lüftungsraum' },
+        moonPool: { ru: 'Шлюзовой бассейн', ua: 'Шлюзовий басейн', en: 'Moon Pool', de: 'Tauchbecken' },
+        messHall: { ru: 'Кают-компания', ua: 'Кают-компанія', en: 'Mess Hall', de: 'Messe' },
+        security: { ru: 'Пост охраны', ua: 'Пост охорони', en: 'Security', de: 'Sicherheitsraum' },
+        comms: { ru: 'Рубка связи', ua: "Рубка зв'язку", en: 'Comms', de: 'Funkraum' },
+        aquarium: { ru: 'Аквариумная', ua: 'Акваріумна', en: 'Aquarium', de: 'Aquarium' },
+        diveRoom: { ru: 'Водолазная', ua: 'Водолазна', en: 'Dive Room', de: 'Taucherraum' },
+        airlock: { ru: 'Шлюз', ua: 'Шлюз', en: 'Airlock', de: 'Schleuse' },
+        lifeSupport: { ru: 'Жизнеобеспечение', ua: 'Життєзабезпечення', en: 'Life Support', de: 'Lebenserhaltung' },
+        switchboard: { ru: 'Щитовая', ua: 'Щитова', en: 'Switchboard', de: 'Schaltraum' },
         corridors: { ru: 'Коридоры', ua: 'Коридори', en: 'Corridors', de: 'Flure' },
     },
 
@@ -137,12 +151,26 @@ export default {
         animalFeed: { ru: 'Покормить животных', ua: 'Нагодувати тварин', en: 'Feed the animals', de: 'Tiere füttern' },
         generatorSync: { ru: 'Синхронизировать генератор', ua: 'Синхронізувати генератор', en: 'Sync the generator', de: 'Generator synchronisieren' },
         fuses: { ru: 'Заменить предохранители', ua: 'Замінити запобіжники', en: 'Replace the fuses', de: 'Sicherungen tauschen' },
+        faultFinding: { ru: 'Найти неисправность', ua: 'Знайти несправність', en: 'Fix the switchboard', de: 'Sicherungskasten reparieren' },
         airflow: { ru: 'Отрегулировать вентиляцию', ua: 'Відрегулювати вентиляцію', en: 'Balance the airflow', de: 'Lüftung einregeln' },
         mixture: { ru: 'Смешать раствор', ua: 'Змішати розчин', en: 'Mix the solution', de: 'Lösung mischen' },
         freezerCode: { ru: 'Код морозильника', ua: 'Код морозильника', en: 'Freezer code', de: 'Gefriercode' },
         backup: { ru: 'Резервная копия', ua: 'Резервна копія', en: 'Data backup', de: 'Datensicherung' },
         filterSwap: { ru: 'Заменить фильтр', ua: 'Замінити фільтр', en: 'Swap the filter', de: 'Filter wechseln' },
         wasteBarrel: { ru: 'Вывезти отходы', ua: 'Вивезти відходи', en: 'Ship the waste', de: 'Abfall entsorgen' },
+        diveTag: { ru: 'Отметиться на доске', ua: 'Відмітитися на дошці', en: 'Check in on the board', de: 'An der Tafel anmelden' },
+        hullWeld: { ru: 'Заварить трещину', ua: 'Заварити тріщину', en: 'Weld the hull', de: 'Rumpf schweißen' },
+        sonar: { ru: 'Проверить сонар', ua: 'Перевірити сонар', en: 'Read the sonar', de: 'Sonar prüfen' },
+        ballast: { ru: 'Выровнять станцию', ua: 'Вирівняти станцію', en: 'Level the station', de: 'Station ausrichten' },
+        handPump: { ru: 'Накачать воздух', ua: 'Накачати повітря', en: 'Pump up the air', de: 'Luft aufpumpen' },
+        manipulator: { ru: 'Взять образец со дна', ua: 'Взяти зразок із дна', en: 'Collect a sea bed sample', de: 'Bodenprobe holen' },
+        cryoTongs: { ru: 'Достать замороженную пробирку', ua: 'Дістати заморожену пробірку', en: 'Take out a frozen tube', de: 'Gefrorenes Röhrchen holen' },
+        titration: { ru: 'Подобрать раствор', ua: 'Підібрати розчин', en: 'Match the solution', de: 'Lösung abstimmen' },
+        specimen: { ru: 'Найти живой организм', ua: 'Знайти живий організм', en: 'Find the live organism', de: 'Lebenden Organismus finden' },
+        netFish: { ru: 'Отловить больную рыбу', ua: 'Виловити хвору рибу', en: 'Remove the sick fish', de: 'Kranken Fisch fangen' },
+        waterProbe: { ru: 'Проба воды', ua: 'Проба води', en: 'Water sample', de: 'Wasserprobe' },
+        droneLaunch: { ru: 'Подготовить дрон', ua: 'Підготувати дрон', en: 'Prepare the drone', de: 'Drohne vorbereiten' },
+        scrubber: { ru: 'Заменить фильтр воздуха', ua: 'Замінити фільтр повітря', en: 'Swap the air filter', de: 'Luftfilter wechseln' },
     },
 
     sabotage: {
@@ -196,7 +224,7 @@ export default {
         report: { ru: 'Сообщить', ua: 'Повідомити', en: 'Report', de: 'Melden' },
         kill: { ru: 'Устранить', ua: 'Усунути', en: 'Kill', de: 'Ausschalten' },
         sabotage: { ru: 'Диверсия', ua: 'Диверсія', en: 'Sabotage', de: 'Sabotage' },
-        plan: { ru: 'План', ua: 'План', en: 'Plan', de: 'Plan' },
+        plan: { ru: 'Карта', ua: 'Карта', en: 'Map', de: 'Karte' },
         ghost: { ru: 'Ты призрак', ua: 'Ти привид', en: 'You are a ghost', de: 'Du bist ein Geist' },
         ghostStaff: {
             ru: 'Живые тебя не видят. Задания всё ещё засчитываются',
@@ -298,7 +326,7 @@ export default {
     },
 
     plan: {
-        title: { ru: 'План лаборатории', ua: 'План лабораторії', en: 'Lab plan', de: 'Laborplan' },
+        title: { ru: 'Карта лаборатории', ua: 'Карта лабораторії', en: 'Lab map', de: 'Laborkarte' },
         you: { ru: 'Ты', ua: 'Ти', en: 'You', de: 'Du' },
         task: { ru: 'Твоё задание', ua: 'Твоє завдання', en: 'Your task', de: 'Deine Aufgabe' },
         fix: { ru: 'Точка устранения', ua: 'Точка усунення', en: 'Fix point', de: 'Reparaturpunkt' },

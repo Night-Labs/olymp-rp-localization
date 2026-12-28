@@ -63,6 +63,20 @@ export default {
             pl: 'Woda poświęcona w świątyni. Jeden łyk - i ciało zostaje oczyszczone z każdej choroby, a zdrowie powraca w pełni. Zachowaj ją na czarną godzinę.',
         },
     },
+    bandage: {
+        name: {
+            ru: 'Бинт',
+            ua: 'Бинт',
+            en: 'Bandage',
+            de: 'Verband',
+        },
+        desc: {
+            ru: 'Восстанавливает 25 HP за 3 секунды, но не выше 75 HP.',
+            ua: 'Відновлює 25 HP за 3 секунди, але не вище 75 HP.',
+            en: 'Restores 25 HP in 3 seconds, but no higher than 75 HP.',
+            de: 'Stellt in 3 Sekunden 25 HP wieder her, aber nicht über 75 HP.',
+        },
+    },
     adrenaline: {
         name: {
             ru: 'Адреналин',

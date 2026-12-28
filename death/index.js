@@ -431,6 +431,12 @@ export default {
             pl: 'Strefa battle royale',
             zh: '大逃杀毒圈',
         },
+        brMortar: {
+            ru: 'Снаряд миномёта',
+            ua: 'Снаряд міномета',
+            en: 'Mortar shell',
+            de: 'Mörsergranate',
+        },
         cat: {
             ru: 'Месть кошки',
             ua: 'Помста кішки',

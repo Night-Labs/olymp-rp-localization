@@ -176,6 +176,62 @@ export default {
             pl: 'Jednorazowy. 25 sekund lotu w promieniu 200 m. Każdy, kogo zobaczy kamera, zostaje oznaczony na twojej mapie na 10 sekund. Gdy dron leci, stoisz w miejscu, a każde obrażenia przywracają cię do ciała.',
         },
     },
+    cover: {
+        name: {
+            ru: 'Складное укрытие',
+            ua: 'Складане укриття',
+            en: 'Folding cover',
+            de: 'Klappdeckung',
+        },
+        desc: {
+            ru: 'Раскладывается за секунду: стальной щит по грудь перед вами. Держит пули, пока его не разобьют, взрыв сносит сразу. Стоять может два ваших щита.',
+            ua: 'Розкладається за секунду: сталевий щит по груди перед вами. Тримає кулі, доки його не розіб\'ють, вибух зносить одразу. Стояти можуть два ваші щити.',
+            en: 'Unfolds in a second: a chest-high steel shield in front of you. Stops bullets until it is shot to pieces, an explosion takes it down at once. Two of yours can stand at a time.',
+            de: 'In einer Sekunde aufgestellt: ein brusthoher Stahlschild vor dir. Hält Kugeln ab, bis er zerschossen ist, eine Explosion zerstört ihn sofort. Zwei von dir können gleichzeitig stehen.',
+        },
+    },
+    motionSensor: {
+        name: {
+            ru: 'Датчик движения',
+            ua: 'Датчик руху',
+            en: 'Motion sensor',
+            de: 'Bewegungsmelder',
+        },
+        desc: {
+            ru: 'Ставится под ноги. Когда в 9 м от него на том же этаже появится противник, вы услышите сигнал и 3 секунды будете видеть это место. Тихо пищит, ломается от одной пули. Работают два датчика сразу.',
+            ua: 'Ставиться під ноги. Коли за 9 м від нього на тому самому поверсі з\'явиться супротивник, ви почуєте сигнал і 3 секунди бачитимете це місце. Тихо пищить, ламається від однієї кулі. Працюють два датчики одночасно.',
+            en: 'Placed at your feet. When an opponent comes within 9 m of it on the same floor, you hear an alert and see the spot for 3 seconds. It beeps quietly and breaks from one bullet. Two work at a time.',
+            de: 'Wird vor deine Füße gelegt. Kommt ein Gegner auf derselben Etage näher als 9 m, hörst du ein Signal und siehst die Stelle 3 Sekunden lang. Er piept leise und zerbricht durch eine Kugel. Zwei sind gleichzeitig aktiv.',
+        },
+    },
+    mortar: {
+        name: {
+            ru: 'Миномёт',
+            ua: 'Міномет',
+            en: 'Mortar',
+            de: 'Mörser',
+        },
+        desc: {
+            ru: 'Ставится на землю под открытым небом и стреляет навесом. Встать за него может любой, кто рядом. Дальность задают угол и заряд, снаряд сносит ветер, первые выстрелы с нового места разлетаются шире.',
+            ua: 'Ставиться на землю просто неба і стріляє навісом. Стати за нього може будь-хто поруч. Дальність задають кут і заряд, снаряд зносить вітер, перші постріли з нового місця розлітаються ширше.',
+            en: 'Set up on the ground under open sky, it fires in a high arc. Anyone next to it can man it. The angle and the charge set the range, the wind carries the shell, and the first shots from a new spot scatter wider.',
+            de: 'Wird unter freiem Himmel auf den Boden gestellt und schießt im hohen Bogen. Jeder in der Nähe kann ihn bedienen. Winkel und Ladung bestimmen die Reichweite, der Wind trägt die Granate ab, und die ersten Schüsse von einer neuen Stelle streuen stärker.',
+        },
+    },
+    mortarShell: {
+        name: {
+            ru: 'Снаряд для миномёта',
+            ua: 'Снаряд для міномета',
+            en: 'Mortar shell',
+            de: 'Mörsergranate',
+        },
+        desc: {
+            ru: 'Нужен для выстрела из миномёта. Осколки ранят в 11 м от взрыва, за стеной урон слабее.',
+            ua: 'Потрібен для пострілу з міномета. Уламки ранять за 11 м від вибуху, за стіною шкода менша.',
+            en: 'Needed to fire the mortar. Its fragments hurt within 11 m of the burst, less behind a wall.',
+            de: 'Wird zum Abfeuern des Mörsers gebraucht. Die Splitter verletzen im Umkreis von 11 m, hinter einer Wand weniger.',
+        },
+    },
     zoneIntel: {
         name: {
             ru: 'Разведданные о зоне',

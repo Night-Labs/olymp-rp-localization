@@ -78,6 +78,7 @@ import tanks from './tanks';
 import insideJob from './insideJob';
 import photoCamera from './photoCamera';
 import filmStudio from './filmStudio';
+import creations from './creations';
 import elevators from './elevators';
 import shootingRange from './shootingRange';
 import prism from './prism';
@@ -135,7 +136,7 @@ import fairground from './fairground';
 import lumber from './lumber';
 import sawmillHeadrig from './sawmillHeadrig';
 import sawmillCarpentry from './sawmillCarpentry';
-import sawmillForklift from './sawmillForklift';
+import sawmillFirewood from './sawmillFirewood';
 import lumberForest from './lumberForest';
 import yachts from './yachts';
 import yachtBroker from './yachtBroker';
@@ -149,6 +150,7 @@ import reports from './reports';
 import cooking from './cooking';
 import trunkHide from './trunkHide';
 import vehiclePush from './vehiclePush';
+import steelhead from './steelhead';
 
 export default {
     account,
@@ -232,6 +234,7 @@ export default {
     insideJob,
     photoCamera,
     filmStudio,
+    creations,
     elevators,
     shootingRange,
     diving,
@@ -289,7 +292,7 @@ export default {
     lumber,
     sawmillHeadrig,
     sawmillCarpentry,
-    sawmillForklift,
+    sawmillFirewood,
     lumberForest,
     yachts,
     yachtBroker,
@@ -303,6 +306,7 @@ export default {
     cooking,
     trunkHide,
     vehiclePush,
+    steelhead,
 };
 
 

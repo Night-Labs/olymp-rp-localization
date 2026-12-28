@@ -181,6 +181,13 @@ const inventory = {
         pl: 'Jesteś zbyt daleko od pojemnika',
     },
 
+    noSpareGuns: {
+        ru: 'Запасное оружие с собой не носят',
+        ua: 'Запасну зброю з собою не носять',
+        en: 'Spare guns are not carried',
+        de: 'Ersatzwaffen werden nicht mitgenommen',
+    },
+
     itemNotAccepted: {
         ru: 'Это сюда не кладут',
         ua: 'Це сюди не кладуть',

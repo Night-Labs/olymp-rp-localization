@@ -27,6 +27,24 @@ export default {
         de: 'Du hast ein Medkit benutzt',
         pl: 'Użyłeś apteczki',
     },
+    usedBandage: {
+        ru: 'Вы перевязали рану',
+        ua: 'Ви перев\'язали рану',
+        en: 'You bandaged your wound',
+        de: 'Du hast deine Wunde verbunden',
+    },
+    playerUsedBandage: {
+        ru: '{{name}} перевязал(а) рану бинтом',
+        ua: '{{name}} перев\'язав(ла) рану бинтом',
+        en: '{{name}} bandaged a wound',
+        de: '{{name}} hat eine Wunde verbunden',
+    },
+    bandageCap: {
+        ru: 'Бинт не лечит выше {{cap}} HP',
+        ua: 'Бинт не лікує вище {{cap}} HP',
+        en: 'A bandage heals no higher than {{cap}} HP',
+        de: 'Ein Verband heilt nicht über {{cap}} HP',
+    },
     armorRepairHeader: {
         ru: 'Ремонт бронежилета',
         ua: 'Ремонт бронежилета',

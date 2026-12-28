@@ -1,0 +1,6 @@
+{
+"stEstateGrounds": {"name":{"ru":"Стилхед: сад поместья Эшкрофт","ua":"Стілхед: сад маєтку Ешкрофт","en":"Steelhead: Ashcroft Estate Grounds","de":"Steelhead: Garten von Ashcroft"},"words":"остров\nострів\ninsel\nособняк\nvilla\nмісто\nгород\ncity\nstadt"},
+"zancudoHangars": {"name":{"ru":"Форт Занкудо, ангары","ua":"Форт Занкудо, ангари","en":"Fort Zancudo Hangars","de":"Fort Zancudo, Hangars"},"words":"армия\nармія\nвоенная база\nсамолёт\nвійськові\nmilitary\nmilitär"},
+"zancudoGate": {"name":{"ru":"Форт Занкудо, ворота","ua":"Форт Занкудо, ворота","en":"Fort Zancudo Gate","de":"Fort Zancudo, Tor"},"words":"армия\nармія\nвоенная база\nmilitär\nвійськові\nmilitary"},
+"zancudoRunwayHangar": {"name":{"ru":"Форт Занкудо, у полосы","ua":"Форт Занкудо, біля смуги","en":"Fort Zancudo Runway Side","de":"Fort Zancudo, Landebahn"},"words":"армия\nармія\nвоенная база\nвійськові\nmilitary\nmilitär"}
+}

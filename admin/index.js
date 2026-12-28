@@ -20,10 +20,13 @@ import clothingReview from './clothingReview';
 import wheelPicker from './wheelPicker';
 import handlingLog from './handlingLog';
 import narutoClones from './narutoClones';
+import transform from './transform';
+import arenaPhotos from './arenaPhotos';
 export default {
     ...cef,
     ...server,
     replays,
+    arenaPhotos,
     ban,
     mute,
     weaponBan,
@@ -43,6 +46,7 @@ export default {
     clothingReview,
     handlingLog,
     narutoClones,
+    transform,
     getOut: {
         ru: 'Для начала выйди из админки',
         ua: 'Для початку вийди з адмінки',

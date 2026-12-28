@@ -8,6 +8,32 @@ export default {
         en: 'Minimize',
         de: 'Minimieren',
     },
+    minimizeGame: {
+        title: {
+            ru: 'Свернуть игру?',
+            ua: 'Згорнути гру?',
+            en: 'Minimize the game?',
+            de: 'Spiel minimieren?',
+        },
+        text: {
+            ru: 'Партия продолжится без вас. Чтобы вернуться, подойдите к любой коробке Монополии и нажмите E.',
+            ua: 'Партія триватиме без вас. Щоб повернутися, підійдіть до будь-якої коробки Монополії та натисніть E.',
+            en: 'The game goes on without you. To come back, walk up to any Monopoly box and press E.',
+            de: 'Das Spiel läuft ohne dich weiter. Um zurückzukehren, geh zu einer beliebigen Monopoly-Box und drücke E.',
+        },
+        timeouts: {
+            ru: 'Время на ход идёт: {{n}} пропуска подряд, и вы выбываете.',
+            ua: 'Час на хід іде: {{n}} пропуски поспіль, і ви вибуваєте.',
+            en: 'Your turn clock keeps running: miss {{n}} in a row and you are out.',
+            de: 'Deine Zugzeit läuft weiter: Nach {{n}} verpassten Zügen in Folge scheidest du aus.',
+        },
+        stay: {
+            ru: 'Остаться',
+            ua: 'Залишитися',
+            en: 'Stay',
+            de: 'Bleiben',
+        },
+    },
     leaveGame: {
         ru: 'Покинуть игру',
         ua: 'Покинути гру',
@@ -37,6 +63,32 @@ export default {
         ua: 'Раунд {{n}}',
         en: 'Round {{n}}',
         de: 'Runde {{n}}',
+    },
+    facts: {
+        time: {
+            ru: 'Время игры',
+            ua: 'Час гри',
+            en: 'Game time',
+            de: 'Spielzeit',
+        },
+        lap: {
+            ru: 'За круг',
+            ua: 'За коло',
+            en: 'Per lap',
+            de: 'Über Start',
+        },
+        rent: {
+            ru: 'Аренда владельцу',
+            ua: 'Оренда власнику',
+            en: 'Rent to the owner',
+            de: 'Miete an Besitzer',
+        },
+        next: {
+            ru: '{{value}} с {{n}} раунда',
+            ua: '{{value}} з {{n}} раунду',
+            en: '{{value}} from round {{n}}',
+            de: '{{value}} ab Runde {{n}}',
+        },
     },
     lobby: {
         box: {
@@ -278,6 +330,12 @@ export default {
             ua: 'За прохід через Старт - {{income}}, за зупинку на ньому ще {{bonus}}',
             en: 'Passing Start pays {{income}}, stopping on it {{bonus}} more',
             de: 'Über Start: {{income}}, genau auf Start: {{bonus}} extra',
+        },
+        startOff: {
+            ru: 'С {{n}} раунда Старт больше не приносит денег',
+            ua: 'З {{n}} раунду Старт більше не приносить грошей',
+            en: 'From round {{n}} on Start pays nothing',
+            de: 'Ab Runde {{n}} bringt Start kein Geld mehr',
         },
         jail: {
             ru: 'Просто экскурсия. Из тюрьмы выходят, выбросив дубль или заплатив {{fee}}',
@@ -613,12 +671,6 @@ export default {
             en: 'Contract',
             de: 'Vertrag',
         },
-        waitRoll: {
-            ru: '{{player}} бросает кубики',
-            ua: '{{player}} кидає кубики',
-            en: '{{player}} rolls the dice',
-            de: '{{player}} würfelt',
-        },
         waitBuy: {
             ru: '{{player}} решает, покупать ли поле',
             ua: '{{player}} вирішує, чи купувати поле',
@@ -719,6 +771,18 @@ export default {
             en: 'No cells to trade',
             de: 'Keine Felder zum Tauschen',
         },
+        mortgaged: {
+            ru: 'залог, ходов: {{turns}}',
+            ua: 'застава, ходів: {{turns}}',
+            en: 'mortgaged, turns: {{turns}}',
+            de: 'verpfändet, Züge: {{turns}}',
+        },
+        balanceHint: {
+            ru: 'Одна сторона может стоить не больше чем вдвое дороже другой',
+            ua: 'Одна сторона може коштувати не більше ніж удвічі дорожче за іншу',
+            en: 'One side may be worth at most twice the other',
+            de: 'Eine Seite darf höchstens doppelt so viel wert sein wie die andere',
+        },
         branchesHint: {
             ru: 'Поля отрасли со звёздами не обмениваются',
             ua: 'Поля галузі із зірками не обмінюються',
@@ -781,6 +845,12 @@ export default {
         },
     },
     player: {
+        assets: {
+            ru: 'Активы',
+            ua: 'Активи',
+            en: 'Assets',
+            de: 'Vermögen',
+        },
         bot: {
             ru: 'Бот',
             ua: 'Бот',
@@ -992,6 +1062,24 @@ export default {
             ua: 'Такий договір неможливий',
             en: 'This contract is not possible',
             de: 'Dieser Vertrag ist nicht möglich',
+        },
+        unfairTrade: {
+            ru: 'Слишком неравный договор',
+            ua: 'Занадто нерівний договір',
+            en: 'The contract is too uneven',
+            de: 'Der Vertrag ist zu ungleich',
+        },
+        inTrade: {
+            ru: 'Поле в договоре, который ждёт ответа',
+            ua: 'Поле в договорі, який чекає на відповідь',
+            en: 'The cell is in a contract awaiting an answer',
+            de: 'Das Feld ist Teil eines offenen Vertrags',
+        },
+        tradeChanged: {
+            ru: 'Договор уже изменился, проверьте условия',
+            ua: 'Договір уже змінився, перевірте умови',
+            en: 'The contract has changed, check its terms',
+            de: 'Der Vertrag hat sich geändert, prüfe die Bedingungen',
         },
         badNumbers: {
             ru: 'Выберите от 1 до 3 чисел',

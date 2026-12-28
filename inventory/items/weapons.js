@@ -1624,6 +1624,21 @@ export const weapons = {
             },
         },
 
+        flashbang: {
+            name: {
+                ru: 'Светошумовая граната',
+                ua: 'Світлошумова граната',
+                en: 'Flashbang',
+                de: 'Blendgranate',
+            },
+            desc: {
+                ru: 'Взрывается через полторы секунды после броска: слепит и глушит всех рядом, кто её видит, и тебя тоже. Отвернись или уйди за стену.',
+                ua: 'Вибухає за півтори секунди після кидка: засліплює й глушить усіх поруч, хто її бачить, і тебе теж. Відвернись або зайди за стіну.',
+                en: 'Goes off a second and a half after the throw: blinds and deafens everyone nearby who can see it, you included. Turn away or get behind a wall.',
+                de: 'Zündet anderthalb Sekunden nach dem Wurf: blendet und betäubt alle in der Nähe, die sie sehen, auch dich. Dreh dich weg oder geh hinter eine Wand.',
+            },
+        },
+
         // ОХОТА (shared/jobs/hunting/weapons)
         hunt_fieldrf: {
             name: {

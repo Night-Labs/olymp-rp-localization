@@ -113,6 +113,38 @@ export const inventory = {
         pl: 'Magazyn frakcji',
     },
 
+    // The battle royale look of the inventory (webviews Inventory/layouts/battleRoyale).
+    battleRoyale: {
+        vicinity: { ru: 'Окрестности', ua: 'Поблизу', en: 'Vicinity', de: 'Umgebung' },
+        // A weapon slot no key is bound to.
+        unbound: { ru: 'Нет', ua: 'Немає', en: 'None', de: 'Keine' },
+        sort: {
+            type: { ru: 'Тип', ua: 'Тип', en: 'Type', de: 'Typ' },
+            recent: { ru: 'Недавние', ua: 'Нещодавні', en: 'Recent', de: 'Neueste' },
+        },
+        // What the right mouse button does to the item under the cursor. Drawn over its icon: 8 characters at most.
+        actions: {
+            pickUp: { ru: 'Взять', ua: 'Взяти', en: 'Pick up', de: 'Nehmen' },
+            equip: { ru: 'Надеть', ua: 'Одягти', en: 'Equip', de: 'Anlegen' },
+            // The same for a weapon: it goes into a weapon slot, nothing is put on.
+            arm: { ru: 'Взять', ua: 'Взяти', en: 'Equip', de: 'Nehmen' },
+            attach: { ru: 'Прикреп.', ua: 'Прикріп.', en: 'Attach', de: 'Anbauen' },
+            use: { ru: 'Использ.', ua: 'Викорис.', en: 'Use', de: 'Nutzen' },
+            drop: { ru: 'Бросить', ua: 'Кинути', en: 'Drop', de: 'Ablegen' },
+        },
+        // The card of the item under the cursor.
+        card: {
+            attachment: { ru: 'Модуль', ua: 'Модуль', en: 'Attachment', de: 'Aufsatz' },
+            headDamage: { ru: 'урона в голову', ua: 'шкоди в голову', en: 'headshot damage', de: 'Kopfschaden' },
+            capacity: { ru: 'кг вместимости', ua: 'кг місткості', en: 'kg capacity', de: 'kg Kapazität' },
+        },
+        counters: {
+            killed: { ru: 'Убито', ua: 'Вбито', en: 'Killed', de: 'Getötet' },
+            assisted: { ru: 'Помощь', ua: 'Допомога', en: 'Assisted', de: 'Assists' },
+            alive: { ru: 'Живы', ua: 'Живі', en: 'Alive', de: 'Am Leben' },
+        },
+    },
+
     contextMenu: {
         kg: {
             ua: ' кг.',

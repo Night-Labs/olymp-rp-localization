@@ -690,6 +690,15 @@ export default {
     },
 
     modes: {
+        // The players' own modes (pages/creations): one mode for every lobby of them.
+        creation: {
+            name: {
+                ru: 'Пользовательский режим',
+                ua: 'Користувацький режим',
+                en: 'Custom mode',
+                de: 'Eigener Modus',
+            },
+        },
         race: {
             name: {
                 ru: 'Гонка',
@@ -801,6 +810,26 @@ export default {
                 pl: 'Gracz',
             },
         },
+        escort: {
+            name: { ru: 'Сопровождение', ua: 'Супровід', en: 'Escort', de: 'Eskorte' },
+            description: {
+                ru: 'Одна команда ведёт броневик по улице, другая его останавливает. Затем стороны меняются. Побеждает команда, которая провела броневик дальше или быстрее.',
+                ua: 'Одна команда веде броневик вулицею, інша його зупиняє. Потім сторони міняються. Перемагає команда, яка провела броневик далі або швидше.',
+                en: 'One team moves an armoured truck down the street, the other stops it. Then they swap sides. The team that gets the truck further or faster wins.',
+                de: 'Ein Team bringt einen gepanzerten Transporter die Straße entlang, das andere hält ihn auf. Dann werden die Seiten getauscht. Es gewinnt das Team, das den Transporter weiter oder schneller bringt.',
+            },
+            scoreboardPlayer: { ru: 'Игрок', ua: 'Гравець', en: 'Player', de: 'Spieler' },
+        },
+        defuse: {
+            name: { ru: 'Закладка бомбы', ua: 'Закладка бомби', en: 'Bomb Defusal', de: 'Bombenentschärfung' },
+            description: {
+                ru: 'Пять на пять, раунды без возрождения. Одна команда закладывает бомбу на одной из двух точек, другая мешает ей или обезвреживает бомбу. Оружие покупают на деньги, заработанные в матче. После половины раундов стороны меняются.',
+                ua: "П'ять на п'ять, раунди без відродження. Одна команда закладає бомбу на одній із двох точок, інша заважає їй або знешкоджує бомбу. Зброю купують за гроші, зароблені в матчі. Після половини раундів сторони міняються.",
+                en: 'Five on five, rounds without respawns. One team plants a bomb at one of two sites, the other stops it or defuses the bomb. Weapons are bought with money earned in the match. The sides swap at half-time.',
+                de: 'Fünf gegen fünf, Runden ohne Respawn. Ein Team legt eine Bombe an einem von zwei Punkten, das andere verhindert es oder entschärft sie. Waffen kaufst du mit Geld aus dem Match. Zur Halbzeit werden die Seiten getauscht.',
+            },
+            scoreboardPlayer: { ru: 'Игрок', ua: 'Гравець', en: 'Player', de: 'Spieler' },
+        },
         gunGame: {
             name: {
                 ru: 'Гонка вооружений',
@@ -895,20 +924,13 @@ export default {
                 pl: 'Jeden gracz zostaje bestią, reszta na niego poluje, aż skończy się czas.',
             },
         },
-        hideAndSeek: {
-            name: {
-                ru: 'Прятки',
-                ua: 'Хованки',
-                en: 'Hide and seek',
-                de: 'Verstecken',
-                pl: 'Chowany',
-            },
+        propHunt: {
+            name: { ru: 'Prop Hunt', ua: 'Prop Hunt', en: 'Prop Hunt', de: 'Prop Hunt' },
             description: {
-                ru: 'Одни прячутся, другие ищут. Продержитесь до конца таймера или найдите всех.',
-                ua: 'Одні ховаються, інші шукають. Протримайтеся до кінця таймера або знайдіть усіх.',
-                en: 'Some hide, the others seek. Last until the timer runs out or find everyone.',
-                de: 'Die einen verstecken sich, die anderen suchen. Halte bis zum Ende durch oder finde alle.',
-                pl: 'Jedni się chowają, drudzy szukają. Wytrzymaj do końca czasu albo znajdź wszystkich.',
+                ru: 'Одна команда превращается в предметы и прячется у всех на виду, другая ищет. Каждый раунд команды меняются.',
+                ua: 'Одна команда перетворюється на предмети й ховається в усіх на очах, інша шукає. Щораунду команди міняються.',
+                en: 'One team turns into objects and hides in plain sight, the other hunts. The teams swap every round.',
+                de: 'Ein Team verwandelt sich in Gegenstände und versteckt sich vor aller Augen, das andere sucht. Jede Runde wird getauscht.',
             },
         },
         tanks: {
@@ -1007,10 +1029,10 @@ export default {
         insideJob: {
             name: { ru: 'Inside Job', ua: 'Inside Job', en: 'Inside Job', de: 'Inside Job' },
             description: {
-                ru: 'Лаборатория Humane Labs. Сотрудники выполняют задания и ищут кротов, кроты устраняют сотрудников по одному, саботируют и лгут на собраниях.',
-                ua: 'Лабораторія Humane Labs. Співробітники виконують завдання й шукають кротів, кроти усувають співробітників по одному, саботують і брешуть на зборах.',
-                en: 'The Humane Labs. Staff do their tasks and hunt the Moles; the Moles take the staff out one by one, sabotage and lie at the meetings.',
-                de: 'Die Humane Labs. Das Personal erledigt Aufgaben und sucht die Maulwürfe; die Maulwürfe schalten es einzeln aus, sabotieren und lügen bei den Besprechungen.',
+                ru: 'Подводная станция. Сотрудники выполняют задания и ищут кротов, кроты устраняют сотрудников по одному, саботируют и лгут на собраниях.',
+                ua: 'Підводна станція. Співробітники виконують завдання й шукають кротів, кроти усувають співробітників по одному, саботують і брешуть на зборах.',
+                en: 'An underwater station. Staff do their tasks and hunt the Moles; the Moles take the staff out one by one, sabotage and lie at the meetings.',
+                de: 'Eine Unterwasserstation. Das Personal erledigt Aufgaben und sucht die Maulwürfe; die Maulwürfe schalten es einzeln aus, sabotieren und lügen bei den Besprechungen.',
             },
         },
     },
@@ -1414,6 +1436,109 @@ export default {
             ua: 'Olymp Arena зараз недоступна, спробуйте за хвилину',
             en: 'Olymp Arena is unavailable right now, try again in a minute',
             de: 'Olymp Arena ist gerade nicht erreichbar, versuche es in einer Minute erneut',
+        },
+        // The players' own modes: refusals of their lobbies and of the catalogue (pages/creations/store.ts).
+        creationGone: {
+            ru: 'Этот режим больше недоступен',
+            ua: 'Цей режим більше недоступний',
+            en: 'This mode is no longer available',
+            de: 'Dieser Modus ist nicht mehr verfügbar',
+        },
+        denied: {
+            ru: 'У вас нет прав на это действие',
+            ua: 'У вас немає прав на цю дію',
+            en: 'You are not allowed to do this',
+            de: 'Du darfst diese Aktion nicht ausführen',
+        },
+        prizes: {
+            ru: 'Призы указаны неверно. Проверьте места и суммы.',
+            ua: 'Призи вказано неправильно. Перевірте місця та суми.',
+            en: 'The prizes are not valid. Check the places and amounts.',
+            de: 'Die Preise sind ungültig. Prüfe Plätze und Beträge.',
+        },
+        // Open worlds of the players' modes.
+        worldOpen: {
+            ru: 'У вас уже открыт другой мир, и в нём играют. Дождитесь, пока он закроется',
+            ua: 'У вас вже відкритий інший світ, і в ньому грають. Дочекайтеся, поки він закриється',
+            en: 'You already have another world open with players in it. Wait until it closes',
+            de: 'Du hast bereits eine andere Welt geöffnet, in der gespielt wird. Warte, bis sie schließt',
+        },
+        worldBusy: {
+            ru: 'Этот мир ещё занят: в нём играют или он сохраняется. Попробуйте через пару минут',
+            ua: 'Цей світ ще зайнятий: у ньому грають або він зберігається. Спробуйте за кілька хвилин',
+            en: 'This world is still in use: it is being played in or saved. Try again in a couple of minutes',
+            de: 'Diese Welt ist noch belegt: Es wird darin gespielt oder sie wird gespeichert. Versuche es in ein paar Minuten erneut',
+        },
+        worldsFull: {
+            ru: 'Сейчас открыто слишком много миров. Попробуйте позже или зайдите в один из них',
+            ua: 'Зараз відкрито забагато світів. Спробуйте пізніше або зайдіть до одного з них',
+            en: 'Too many worlds are open right now. Try again later or join one of them',
+            de: 'Gerade sind zu viele Welten geöffnet. Versuche es später oder tritt einer davon bei',
+        },
+        worldClosing: {
+            ru: 'Этот мир закрывается. Его можно будет открыть снова через несколько минут',
+            ua: 'Цей світ закривається. Його можна буде відкрити знову за кілька хвилин',
+            en: 'This world is closing. It can be opened again in a few minutes',
+            de: 'Diese Welt schließt gerade. Sie kann in ein paar Minuten wieder geöffnet werden',
+        },
+        removed: {
+            ru: 'Администрация убрала вас из этого мира. Вернуться можно в течение часа после этого, попробуйте позже',
+            ua: 'Адміністрація прибрала вас із цього світу. Повернутися можна за годину після цього, спробуйте пізніше',
+            en: 'The staff removed you from this world. You can come back an hour after that, try again later',
+            de: 'Die Administration hat dich aus dieser Welt entfernt. Eine Stunde danach kannst du zurückkommen, versuche es später',
+        },
+        creationBanned: {
+            ru: 'Администрация запретила вам создавать режимы',
+            ua: 'Адміністрація заборонила вам створювати режими',
+            en: 'Staff have barred you from creating modes',
+            de: 'Das Team hat dir das Erstellen von Modi untersagt',
+        },
+        creationInvalid: {
+            ru: 'Эти данные не подходят. Проверьте поля.',
+            ua: 'Ці дані не підходять. Перевірте поля.',
+            en: 'This data is not valid. Check the fields.',
+            de: 'Diese Angaben sind ungültig. Prüfe die Felder.',
+        },
+        creationOwn: {
+            ru: 'Это ваш режим: решение принимает другой администратор',
+            ua: 'Це ваш режим: рішення приймає інший адміністратор',
+            en: 'This is your own mode: another staff member decides on it',
+            de: 'Das ist dein eigener Modus: Darüber entscheidet ein anderer Administrator',
+        },
+        creationCannotBan: {
+            ru: 'Запретить этому автору создавать режимы отсюда нельзя',
+            ua: 'Заборонити цьому автору створювати режими звідси не можна',
+            en: 'This author cannot be barred from here',
+            de: 'Dieser Autor kann von hier aus nicht gesperrt werden',
+        },
+        creationChanged: {
+            ru: 'Пока вы смотрели, решение уже принял другой администратор. Состояние обновлено.',
+            ua: 'Поки ви дивилися, рішення вже ухвалив інший адміністратор. Стан оновлено.',
+            en: 'Another staff member has acted meanwhile. What you see is up to date now.',
+            de: 'Inzwischen hat ein anderer Administrator entschieden. Die Anzeige ist jetzt aktuell.',
+        },
+        creationHigher: {
+            ru: 'Это решение вам недоступно',
+            ua: 'Це рішення вам недоступне',
+            en: 'This decision is not available to you',
+            de: 'Diese Entscheidung steht dir nicht zu',
+        },
+        creationPrizes: {
+            ru: 'В этой игре разыгрывают призы. Решите, что с ними будет, и закройте её снова.',
+            ua: 'У цій грі розігрують призи. Вирішіть, що з ними буде, і закрийте її знову.',
+            en: 'This game is played for prizes. Decide what becomes of them and close it again.',
+            de: 'In diesem Spiel geht es um Preise. Entscheide, was mit ihnen geschieht, und schließe es erneut.',
+        },        creationTitle: {
+            ru: 'Такое название нельзя использовать',
+            ua: 'Таку назву не можна використати',
+            en: 'This name cannot be used',
+            de: 'Dieser Name kann nicht verwendet werden',
+        },
+        noCoins: {
+            ru: 'Не хватает Olymp-Coins',
+            ua: 'Не вистачає Olymp-Coins',
+            en: 'Not enough Olymp-Coins',
+            de: 'Nicht genug Olymp-Coins',
         },
     },
 
@@ -2306,6 +2431,13 @@ export default {
             // Inside Job: task steps done, votes for a Mole who was ejected.
             tasks: { ru: 'Задания', ua: 'Завдання', en: 'Tasks', de: 'Aufgaben' },
             votes: { ru: 'Верные голоса', ua: 'Влучні голоси', en: 'Correct votes', de: 'Richtige Stimmen' },
+            // Prop Hunt: hiders found.
+            found: { ru: 'Найдено', ua: 'Знайдено', en: 'Found', de: 'Gefunden' },
+            // Escort: time at the truck, moving it or stopping it.
+            // Bomb defusal: bombs planted, bombs defused.
+            plants: { ru: 'Закладки', ua: 'Закладки', en: 'Plants', de: 'Gelegt' },
+            defuses: { ru: 'Обезврежено', ua: 'Знешкоджено', en: 'Defuses', de: 'Entschärft' },
+            payloadMs: { ru: 'У броневика', ua: 'Броневик', en: 'At the truck', de: 'Transporter' },
             survivedMs: {
                 ru: 'Выживание',
                 ua: 'Виживання',
@@ -2502,6 +2634,9 @@ export default {
             de: 'Friendly Fire',
             pl: 'Ogień przyjacielski',
         },
+        // Bomb defusal.
+        roundsToWin: { ru: 'Раундов до победы', ua: 'Раундів до перемоги', en: 'Rounds to win', de: 'Runden zum Sieg' },
+        firstPerson: { ru: 'Только от первого лица', ua: 'Тільки від першої особи', en: 'First person only', de: 'Nur Egoperspektive' },
         // GTA Online's GTA race mode: weapons, boosts, rockets and repairs on the course.
         gtaRace: {
             ru: 'Боевая гонка',
@@ -2544,6 +2679,8 @@ export default {
         // GTA Online's power player and bounty streaks, and everyone on the radar at the start and the end.
         powerPlay: { ru: 'Power Player и серии', ua: 'Power Player і серії', en: 'Power Player and streaks', de: 'Power Player und Serien' },
         campBlips: { ru: 'Кемперы на радаре', ua: 'Кемпери на радарі', en: 'Campers on the radar', de: 'Camper auf dem Radar' },
+        // Escort: the clock of one attack.
+        attackTime: { ru: 'Время атаки', ua: 'Час атаки', en: 'Attack time', de: 'Angriffszeit' },
         // Inside Job (docs/inside-job-design.md 2.3).
         moles: { ru: 'Кроты', ua: 'Кроти', en: 'Moles', de: 'Maulwürfe' },
         killCooldown: { ru: 'Перезарядка устранения', ua: 'Перезарядка усунення', en: 'Kill cooldown', de: 'Abklingzeit Ausschalten' },
@@ -2560,6 +2697,12 @@ export default {
         roamVoice: { ru: 'Голос вне собраний', ua: 'Голос поза зборами', en: 'Voice between meetings', de: 'Sprache außerhalb der Besprechung' },
         staffRoles: { ru: 'Роли сотрудников', ua: 'Ролі співробітників', en: 'Staff roles', de: 'Personalrollen' },
         moleRoles: { ru: 'Роли кротов', ua: 'Ролі кротів', en: 'Mole roles', de: 'Maulwurfrollen' },
+        // Prop Hunt (docs/prop-hunt-design.md 1).
+        rounds: { ru: 'Раунды', ua: 'Раунди', en: 'Rounds', de: 'Runden' },
+        huntTime: { ru: 'Время поиска', ua: 'Час пошуку', en: 'Hunt time', de: 'Suchzeit' },
+        propChanges: { ru: 'Смены предмета', ua: 'Зміни предмета', en: 'Object changes', de: 'Gegenstandswechsel' },
+        propDecoys: { ru: 'Приманки', ua: 'Приманки', en: 'Decoys', de: 'Köder' },
+        missPenalty: { ru: 'Штраф за промах', ua: 'Штраф за промах', en: 'Miss penalty', de: 'Strafe für Fehlschüsse' },
     },
 
     // The line under a setting in the create form, for the settings marked `hint` (shared/systems/gameEvents/arena/types.ts).
@@ -2586,6 +2729,12 @@ export default {
     },
 
     options: {
+        // Bomb defusal: a match of 13 plays 24 rounds at most.
+        roundsToWin: {
+            13: { ru: '13', ua: '13', en: '13', de: '13' },
+            9: { ru: '9', ua: '9', en: '9', de: '9' },
+            5: { ru: '5', ua: '5', en: '5', de: '5' },
+        },
         // Shooting matches: the kill target (`scoreTarget`).
         scoreTarget: {
             auto: { ru: 'По числу игроков', ua: 'За кількістю гравців', en: 'By player count', de: 'Nach Spielerzahl' },
@@ -3065,7 +3214,21 @@ export default {
             // The Inside Job labs (shared/configs/insideJob/maps).
             humaneLabs: { ru: 'Humane Labs', ua: 'Humane Labs', en: 'Humane Labs', de: 'Humane Labs' },
             orbitalLab: { ru: 'Орбитальная лаборатория', ua: 'Орбітальна лабораторія', en: 'Orbital Lab', de: 'Orbitallabor' },
+            sunkenLab: { ru: 'Подводная станция', ua: 'Підводна станція', en: 'Sunken Station', de: 'Unterwasserstation' },
             lockedLab: { ru: 'Запертая лаборатория', ua: 'Замкнена лабораторія', en: 'Locked Lab', de: 'Verschlossenes Labor' },
+            // The Prop Hunt maps (shared/configs/propHunt/catalog).
+            casinoBack: { ru: 'Подсобки казино', ua: 'Підсобки казино', en: 'Casino Backrooms', de: 'Casino-Hinterräume' },
+            lifeinvader: { ru: 'Lifeinvader', ua: 'Lifeinvader', en: 'Lifeinvader', de: 'Lifeinvader' },
+            morgue: { ru: 'Морг', ua: 'Морг', en: 'Morgue', de: 'Leichenhalle' },
+            garmentFactory: { ru: 'Швейная фабрика', ua: 'Швейна фабрика', en: 'Garment Factory', de: 'Textilfabrik' },
+            bailOffice: { ru: 'Контора залогов', ua: 'Контора застав', en: 'Bail Office', de: 'Kautionsbüro' },
+            recycling: { ru: 'Центр переработки', ua: 'Центр переробки', en: 'Recycling Center', de: 'Recyclinghof' },
+            oneilRanch: { ru: 'O\'Neil Ranch', ua: 'O\'Neil Ranch', en: 'O\'Neil Ranch', de: 'O\'Neil Ranch' },
+            vespucciBeach: { ru: 'Vespucci Beach', ua: 'Vespucci Beach', en: 'Vespucci Beach', de: 'Vespucci Beach' },
+            stabCity: { ru: 'Stab City', ua: 'Stab City', en: 'Stab City', de: 'Stab City' },
+            cayoDock: { ru: 'Причал Cayo Perico', ua: 'Причал Cayo Perico', en: 'Cayo Perico Dock', de: 'Hafen von Cayo Perico' },
+            boatyard: { ru: 'Лодочная мастерская', ua: 'Човнова майстерня', en: 'Boatyard', de: 'Bootswerft' },
+            drydock: { ru: 'Сухой док', ua: 'Сухий док', en: 'Dry Dock', de: 'Trockendock' },
             // The tank battle maps (shared/configs/tanks/maps): place names as in the game.
             losSantosAirport: {
                 ru: 'Los Santos International',
@@ -3087,6 +3250,24 @@ export default {
                 en: 'Grapeseed Farm',
                 de: 'Grapeseed Farm',
                 pl: 'Grapeseed Farm',
+            },
+            steelheadRaftCreek: {
+                ru: 'Steelhead: Raft Creek',
+                ua: 'Steelhead: Raft Creek',
+                en: 'Steelhead: Raft Creek',
+                de: 'Steelhead: Raft Creek',
+            },
+            steelheadCopperRidge: {
+                ru: 'Steelhead: Copper Ridge',
+                ua: 'Steelhead: Copper Ridge',
+                en: 'Steelhead: Copper Ridge',
+                de: 'Steelhead: Copper Ridge',
+            },
+            steelheadSouthernBluffs: {
+                ru: 'Steelhead: Southern Bluffs',
+                ua: 'Steelhead: Southern Bluffs',
+                en: 'Steelhead: Southern Bluffs',
+                de: 'Steelhead: Southern Bluffs',
             },
             mazeBankArena: {
                 ru: 'Maze Bank Arena',
@@ -3144,6 +3325,12 @@ export default {
                 de: 'Cayo Perico',
                 pl: 'Cayo Perico',
             },
+            steelhead: {
+                ru: 'Steelhead',
+                ua: 'Steelhead',
+                en: 'Steelhead',
+                de: 'Steelhead',
+            },
             sandyShores: {
                 ru: 'Sandy Shores',
                 ua: 'Sandy Shores',
@@ -3186,6 +3373,14 @@ export default {
                 de: 'Mirror Park',
                 pl: 'Mirror Park',
             },
+            // The bomb defusal maps (shared/configs/defuse/maps).
+            defuse_bazaar: { ru: 'Базар', ua: 'Базар', en: 'Bazaar', de: 'Basar' },
+            defuse_medina: { ru: 'Медина', ua: 'Медіна', en: 'Medina', de: 'Medina' },
+            defuse_lostpalace: { ru: 'Lost Palace', ua: 'Lost Palace', en: 'Lost Palace', de: 'Lost Palace' },
+            defuse_chnpp: { ru: 'ЧАЭС', ua: 'ЧАЕС', en: 'Chornobyl NPP', de: 'KKW Tschernobyl' },
+            // The escort maps (shared/configs/escort/maps).
+            escort_studio: { ru: 'Киностудия', ua: 'Кіностудія', en: 'Film Studio', de: 'Filmstudio' },
+            escort_paleto: { ru: 'Палето-Бэй', ua: 'Палето-Бей', en: 'Paleto Bay', de: 'Paleto Bay' },
             // GTA Online Deathmatch and Team Deathmatch job titles (`shared/configs/arena/shootingMaps`),
             // kept as the game shows them in every language.
             dm_ace_liquor: { ru: 'Ace Liquor', ua: 'Ace Liquor', en: 'Ace Liquor', de: 'Ace Liquor', pl: 'Ace Liquor' },
@@ -3476,19 +3671,65 @@ export default {
             de: 'Solange dieses Menü offen ist, spawnst du nicht. Es schließt sich in {{value}} s von selbst.',
             pl: 'Dopóki menu jest otwarte, nie odrodzisz się. Zamknie się samo za {{value}} s.',
         },
-        slotEmpty: {
-            ru: 'Лобби не разрешает оружие этого слота.',
-            ua: 'Лобі не дозволяє зброю цього слота.',
-            en: 'This lobby allows no weapon in this slot.',
-            de: 'Diese Lobby erlaubt keine Waffe in diesem Slot.',
-            pl: 'To lobby nie pozwala na broń w tym slocie.',
+        damage: {
+            ru: 'Урон',
+            ua: 'Шкода',
+            en: 'Damage',
+            de: 'Schaden',
         },
-        done: {
-            ru: 'Сохранить набор',
-            ua: 'Зберегти набір',
-            en: 'Save loadout',
-            de: 'Ausrüstung speichern',
-            pl: 'Zapisz zestaw',
+        head: {
+            ru: 'В голову',
+            ua: 'У голову',
+            en: 'Headshot',
+            de: 'Kopftreffer',
+        },
+        rate: {
+            ru: 'Выстр./мин',
+            ua: 'Постр./хв',
+            en: 'Rounds/min',
+            de: 'Schuss/min',
+        },
+        range: {
+            ru: 'Дальность',
+            ua: 'Дальність',
+            en: 'Range',
+            de: 'Reichweite',
+        },
+        clip: {
+            ru: 'Магазин',
+            ua: 'Магазин',
+            en: 'Magazine',
+            de: 'Magazin',
+        },
+        yourSet: {
+            ru: 'Твой набор',
+            ua: 'Твій набір',
+            en: 'Your loadout',
+            de: 'Deine Ausrüstung',
+        },
+        empty: {
+            ru: 'Пусто',
+            ua: 'Порожньо',
+            en: 'Empty',
+            de: 'Leer',
+        },
+        hintGroup: {
+            ru: 'Категория, потом оружие',
+            ua: 'Категорія, потім зброя',
+            en: 'Category, then weapon',
+            de: 'Kategorie, dann Waffe',
+        },
+        hintWeapon: {
+            ru: 'Выбрать оружие',
+            ua: 'Вибрати зброю',
+            en: 'Pick a weapon',
+            de: 'Waffe wählen',
+        },
+        hintClose: {
+            ru: 'Закрыть',
+            ua: 'Закрити',
+            en: 'Close',
+            de: 'Schließen',
         },
         nextSpawn: {
             ru: 'Новый набор выдадут при следующем появлении.',
@@ -3496,6 +3737,25 @@ export default {
             en: 'Your new loadout is handed out at your next spawn.',
             de: 'Die neue Ausrüstung gibt es beim nächsten Spawn.',
             pl: 'Nowy zestaw otrzymasz przy następnym odrodzeniu.',
+        },
+        // Escort: the strong weapons are bought for one life with points earned in the match.
+        left: {
+            ru: 'Очки',
+            ua: 'Очки',
+            en: 'Points',
+            de: 'Punkte',
+        },
+        shopNote: {
+            ru: 'Оружие с ценой служит до смерти. Очки дают за убийства, за время у броневика и просто со временем.',
+            ua: 'Зброя з ціною служить до смерті. Очки дають за вбивства, за час біля броневика і просто з часом.',
+            en: 'A weapon with a price lasts until you die. Points come from kills, from time at the truck and with time.',
+            de: 'Eine Waffe mit Preis hält bis zum Tod. Punkte gibt es für Kills, für Zeit am Transporter und mit der Zeit.',
+        },
+        notEnough: {
+            ru: 'Не хватает очков.',
+            ua: 'Не вистачає очок.',
+            en: 'Not enough points.',
+            de: 'Nicht genug Punkte.',
         },
     },
 
@@ -3682,46 +3942,100 @@ export default {
             },
             teamSwitchTitle: { ru: 'Вы в другой команде', ua: 'Ви в іншій команді', en: 'You switched sides', de: 'Du hast das Team gewechselt' },
             teamSwitchLine: { ru: 'Для баланса сторон', ua: 'Для балансу сторін', en: 'To keep the sides even', de: 'Für ausgeglichene Teams' },
+            // Escort (`EscortMoment`): one wording for the attackers, one for the defenders.
+            escort: {
+                go: {
+                    attackTitle: { ru: 'Вперёд', ua: 'Вперед', en: 'Go', de: 'Los' },
+                    attackLine: { ru: 'Ведите броневик к финишу', ua: 'Ведіть броневик до фінішу', en: 'Move the truck to the finish', de: 'Bring den Transporter ins Ziel' },
+                    defenceTitle: { ru: 'Атака началась', ua: 'Атака почалася', en: 'The attack is on', de: 'Der Angriff läuft' },
+                    defenceLine: { ru: 'Не подпускайте соперников к броневику', ua: 'Не підпускайте суперників до броневика', en: 'Keep your rivals off the truck', de: 'Halte die Gegner vom Transporter fern' },
+                },
+                checkpoint: {
+                    attackTitle: { ru: 'Контрольная точка взята', ua: 'Контрольну точку взято', en: 'Checkpoint reached', de: 'Kontrollpunkt erreicht' },
+                    attackLine: { ru: 'Ведите броневик дальше', ua: 'Ведіть броневик далі', en: 'Keep the truck moving', de: 'Bring den Transporter weiter' },
+                    defenceTitle: { ru: 'Контрольная точка потеряна', ua: 'Контрольну точку втрачено', en: 'Checkpoint lost', de: 'Kontrollpunkt verloren' },
+                    defenceLine: { ru: 'Остановите броневик у следующей', ua: 'Зупиніть броневик біля наступної', en: 'Stop the truck before the next one', de: 'Stoppe den Transporter vor dem nächsten' },
+                },
+                overtime: {
+                    attackTitle: { ru: 'Овертайм', ua: 'Овертайм', en: 'Overtime', de: 'Verlängerung' },
+                    attackLine: { ru: 'Не отходите от броневика', ua: 'Не відходьте від броневика', en: 'Stay at the truck', de: 'Bleib am Transporter' },
+                    defenceTitle: { ru: 'Овертайм', ua: 'Овертайм', en: 'Overtime', de: 'Verlängerung' },
+                    defenceLine: { ru: 'Оттесните соперников от броневика', ua: 'Відтісніть суперників від броневика', en: 'Push your rivals off the truck', de: 'Dräng die Gegner vom Transporter weg' },
+                },
+                delivered: {
+                    attackTitle: { ru: 'Броневик доставлен', ua: 'Броневик доставлено', en: 'Truck delivered', de: 'Transporter am Ziel' },
+                    attackLine: { ru: 'Ваша атака удалась', ua: 'Ваша атака вдалася', en: 'Your attack succeeded', de: 'Dein Angriff war erfolgreich' },
+                    defenceTitle: { ru: 'Броневик доставлен', ua: 'Броневик доставлено', en: 'Truck delivered', de: 'Transporter am Ziel' },
+                    defenceLine: { ru: 'Соперники довели его до финиша', ua: 'Суперники довели його до фінішу', en: 'Your rivals got it to the finish', de: 'Die Gegner haben ihn ins Ziel gebracht' },
+                },
+                held: {
+                    attackTitle: { ru: 'Атака остановлена', ua: 'Атаку зупинено', en: 'Attack stopped', de: 'Angriff gestoppt' },
+                    attackLine: { ru: 'Броневик не доехал до финиша', ua: 'Броневик не доїхав до фінішу', en: 'The truck did not reach the finish', de: 'Der Transporter kam nicht ins Ziel' },
+                    defenceTitle: { ru: 'Вы отстояли', ua: 'Ви встояли', en: 'You held', de: 'Verteidigung gehalten' },
+                    defenceLine: { ru: 'Броневик не доехал до финиша', ua: 'Броневик не доїхав до фінішу', en: 'The truck did not reach the finish', de: 'Der Transporter kam nicht ins Ziel' },
+                },
+                // The second attack came further than the first one: the match is over on the spot.
+                won: {
+                    attackTitle: { ru: 'Победа', ua: 'Перемога', en: 'Victory', de: 'Sieg' },
+                    attackLine: { ru: 'Вы провели броневик дальше соперников', ua: 'Ви провели броневик далі за суперників', en: 'You moved the truck further than your rivals', de: 'Du hast den Transporter weiter gebracht als die Gegner' },
+                    defenceTitle: { ru: 'Поражение', ua: 'Поразка', en: 'Defeat', de: 'Niederlage' },
+                    defenceLine: { ru: 'Соперники провели броневик дальше вас', ua: 'Суперники провели броневик далі за вас', en: 'Your rivals moved the truck further than you', de: 'Die Gegner haben den Transporter weiter gebracht als du' },
+                },
+                swap: {
+                    attackTitle: { ru: 'Смена сторон', ua: 'Зміна сторін', en: 'Sides swapped', de: 'Seitenwechsel' },
+                    attackLine: { ru: 'Теперь вы атакуете', ua: 'Тепер ви атакуєте', en: 'You attack now', de: 'Jetzt greifst du an' },
+                    defenceTitle: { ru: 'Смена сторон', ua: 'Зміна сторін', en: 'Sides swapped', de: 'Seitenwechsel' },
+                    defenceLine: { ru: 'Теперь вы защищаетесь', ua: 'Тепер ви захищаєтеся', en: 'You defend now', de: 'Jetzt verteidigst du' },
+                },
+            },
         },
     },
 
-    // The intro of a shooting match (webviews hud/components/shooter/ShooterIntro.vue): the title over the map, and the word at GO.
-    intro: {
-        // Score limits are multiples of five: the plural form never changes.
-        kills: {
-            ru: 'До {{value}} убийств',
-            ua: 'До {{value}} вбивств',
-            en: 'First to {{value}} kills',
-            de: 'Bis {{value}} Kills',
-            pl: 'Do {{value}} zabójstw',
+    // Escort: the payload's track (webviews hud/components/escort/EscortHud.vue), every line from the viewer's side.
+    escortHud: {
+        overtime: { ru: 'Овертайм', ua: 'Овертайм', en: 'Overtime', de: 'Verlängerung' },
+        role: {
+            attack: { ru: 'Вы атакуете', ua: 'Ви атакуєте', en: 'You attack', de: 'Du greifst an' },
+            defence: { ru: 'Вы защищаетесь', ua: 'Ви захищаєтеся', en: 'You defend', de: 'Du verteidigst' },
         },
-        weaponChoice: {
-            ru: 'Оружие на выбор: {{value}}',
-            ua: 'Зброя на вибір: {{value}}',
-            en: 'Weapons to pick from: {{value}}',
-            de: 'Waffen zur Wahl: {{value}}',
-            pl: 'Broń do wyboru: {{value}}',
+        goal: {
+            attack: { ru: 'Доведите броневик до финиша', ua: 'Доведіть броневик до фінішу', en: 'Move the truck to the finish', de: 'Bring den Transporter ins Ziel' },
+            defence: { ru: 'Не пустите броневик к финишу', ua: 'Не пустіть броневик до фінішу', en: 'Keep the truck from the finish', de: 'Halte den Transporter vom Ziel fern' },
         },
-        ladder: {
-            ru: 'Лестница из {{value}} стволов',
-            ua: 'Драбина з {{value}} стволів',
-            en: 'A ladder of {{value}} weapons',
-            de: 'Eine Leiter aus {{value}} Waffen',
-            pl: 'Drabinka z {{value}} broni',
+        // The second leg after a first attack that was stopped: its distance is the one to beat.
+        goalDistance: {
+            attack: { ru: 'Проведите броневик дальше {{value}} м', ua: 'Проведіть броневик далі {{value}} м', en: 'Move the truck past {{value}} m', de: 'Bring den Transporter weiter als {{value}} m' },
+            defence: { ru: 'Не пустите броневик дальше {{value}} м', ua: 'Не пустіть броневик далі {{value}} м', en: 'Keep the truck under {{value}} m', de: 'Stoppe den Transporter vor {{value}} m' },
         },
-        team: {
-            ru: 'Ваша команда: {{team}}',
-            ua: 'Ваша команда: {{team}}',
-            en: 'Your team: {{team}}',
-            de: 'Dein Team: {{team}}',
-            pl: 'Twoja drużyna: {{team}}',
+        // ...and after one that got through: its time is.
+        goalTime: {
+            attack: { ru: 'Доведите броневик быстрее {{time}}', ua: 'Доведіть броневик швидше {{time}}', en: 'Deliver the truck in under {{time}}', de: 'Bring den Transporter in unter {{time}} ins Ziel' },
+            defence: { ru: 'Продержитесь {{time}}', ua: 'Протримайтеся {{time}}', en: 'Hold out for {{time}}', de: 'Halte {{time}} durch' },
         },
-        fight: {
-            ru: 'Бой',
-            ua: 'Бій',
-            en: 'Fight',
-            de: 'Kampf',
-            pl: 'Walka',
+        status: {
+            attack: {
+                idle: { ru: 'Встаньте у броневика', ua: 'Станьте біля броневика', en: 'Get to the truck', de: 'Stell dich an den Transporter' },
+                moving: { ru: 'Броневик едет', ua: 'Броневик їде', en: 'The truck is moving', de: 'Der Transporter fährt' },
+                contested: { ru: 'Соперник у броневика, выбейте его', ua: 'Суперник біля броневика, вибийте його', en: 'A rival is at the truck, take them out', de: 'Gegner am Transporter, schalte ihn aus' },
+                blocked: { ru: 'Освободите дорогу броневику', ua: 'Звільніть дорогу броневику', en: 'Clear the way for the truck', de: 'Macht dem Transporter den Weg frei' },
+                rollback: { ru: 'Броневик откатывается', ua: 'Броневик відкочується', en: 'The truck is rolling back', de: 'Der Transporter rollt zurück' },
+            },
+            defence: {
+                idle: { ru: 'Не подпускайте соперников к броневику', ua: 'Не підпускайте суперників до броневика', en: 'Keep your rivals off the truck', de: 'Halte die Gegner vom Transporter fern' },
+                moving: { ru: 'Соперники ведут броневик, остановите их', ua: 'Суперники ведуть броневик, зупиніть їх', en: 'Your rivals are moving the truck, stop them', de: 'Gegner bewegen den Transporter, stoppe sie' },
+                contested: { ru: 'Вы держите броневик', ua: 'Ви тримаєте броневик', en: 'You are holding the truck', de: 'Du hältst den Transporter auf' },
+                blocked: { ru: 'Соперники сами мешают броневику проехать', ua: 'Суперники самі заважають броневику проїхати', en: 'Your rivals are in the way of the truck', de: 'Die Gegner stehen dem Transporter im Weg' },
+                rollback: { ru: 'Броневик откатывается', ua: 'Броневик відкочується', en: 'The truck is rolling back', de: 'Der Transporter rollt zurück' },
+            },
+        },
+        // The break: what the attack came to, and who attacks next.
+        result: {
+            deliveredIn: { ru: 'Броневик доставлен за {{time}}', ua: 'Броневик доставлено за {{time}}', en: 'Truck delivered in {{time}}', de: 'Transporter in {{time}} am Ziel' },
+            stopped: { ru: 'Броневик прошёл {{value}} из {{total}} м', ua: 'Броневик пройшов {{value}} з {{total}} м', en: 'The truck made {{value}} of {{total}} m', de: 'Der Transporter kam {{value}} von {{total}} m weit' },
+        },
+        next: {
+            attack: { ru: 'Следующими атакуете вы', ua: 'Наступними атакуєте ви', en: 'You attack next', de: 'Als Nächstes greifst du an' },
+            defence: { ru: 'Следующими атакуют соперники', ua: 'Наступними атакують суперники', en: 'Your rivals attack next', de: 'Als Nächstes greifen die Gegner an' },
         },
     },
 

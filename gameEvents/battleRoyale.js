@@ -316,11 +316,11 @@ export default {
             pl: 'Przeszukaj',
         },
         name: {
-            ru: 'Вещи игрока',
-            ua: 'Речі гравця',
-            en: "A player's gear",
-            de: 'Ausrüstung eines Spielers',
-            pl: 'Rzeczy gracza',
+            ru: 'Вещи: {{name}}',
+            ua: 'Речі: {{name}}',
+            en: 'Gear: {{name}}',
+            de: 'Ausrüstung: {{name}}',
+            pl: 'Rzeczy: {{name}}',
         },
     },
 
@@ -333,11 +333,11 @@ export default {
             pl: 'Przeszukaj ciało',
         },
         name: {
-            ru: 'Тело игрока',
-            ua: 'Тіло гравця',
-            en: "A player's body",
-            de: 'Leiche eines Spielers',
-            pl: 'Ciało gracza',
+            ru: 'Тело: {{name}}',
+            ua: 'Тіло: {{name}}',
+            en: 'Body: {{name}}',
+            de: 'Leiche: {{name}}',
+            pl: 'Ciało: {{name}}',
         },
     },
 
@@ -362,6 +362,67 @@ export default {
             en: 'Small supply crate',
             de: 'Kleine Versorgungskiste',
             pl: 'Mała skrzynia zaopatrzenia',
+        },
+    },
+
+    mortar: {
+        man: {
+            ru: 'Встать за миномёт',
+            ua: 'Стати за міномет',
+            en: 'Man the mortar',
+            de: 'Mörser bedienen',
+        },
+        range: {
+            ru: 'ДЛН',
+            ua: 'ДЛН',
+            en: 'RNG',
+            de: 'ENTF',
+        },
+        mapLoading: {
+            ru: 'Местность загружается',
+            ua: 'Місцевість завантажується',
+            en: 'Terrain is loading',
+            de: 'Gelände wird geladen',
+        },
+        noShells: {
+            ru: 'Снаряды закончились',
+            ua: 'Снаряди закінчилися',
+            en: 'Out of shells',
+            de: 'Keine Granaten mehr',
+        },
+        units: {
+            m: {
+                ru: 'м',
+                ua: 'м',
+                en: 'm',
+                de: 'm',
+            },
+            ms: {
+                ru: 'м/с',
+                ua: 'м/с',
+                en: 'm/s',
+                de: 'm/s',
+            },
+        },
+        hints: {
+            range: {
+                ru: 'Настроить дальность',
+                ua: 'Налаштувати дальність',
+                en: 'Adjust range',
+                de: 'Reichweite einstellen',
+            },
+            pack: {
+                ru: 'Собрать',
+                ua: 'Зібрати',
+                en: 'Pack up',
+                de: 'Abbauen',
+            },
+            leave: {
+                ru: 'Выход',
+                ua: 'Вихід',
+                en: 'Exit',
+                de: 'Verlassen',
+            },
         },
     },
 
@@ -414,6 +475,48 @@ export default {
             en: 'A bandage heals no higher than 75 HP',
             de: 'Ein Verband heilt nicht über 75 HP',
             pl: 'Bandaż nie leczy powyżej 75 HP',
+        },
+        deployOnFoot: {
+            ru: 'Ставить можно только стоя на земле',
+            ua: 'Ставити можна лише стоячи на землі',
+            en: 'You can only place it while standing on the ground',
+            de: 'Du kannst es nur aufstellen, wenn du auf dem Boden stehst',
+        },
+        deployMoved: {
+            ru: 'Вы отошли, предмет остался у вас',
+            ua: 'Ви відійшли, предмет залишився у вас',
+            en: 'You moved away, the item is still with you',
+            de: 'Du hast dich entfernt, der Gegenstand bleibt bei dir',
+        },
+        deployNoGround: {
+            ru: 'Здесь не поместится: нужно ровное свободное место',
+            ua: 'Тут не поміститься: потрібне рівне вільне місце',
+            en: 'It does not fit here: it needs level, free ground',
+            de: 'Hier passt es nicht hin: Es braucht ebenen, freien Boden',
+        },
+        deployBlocks: {
+            ru: 'Укрытие перекроет замок, ящик или пульт: поставьте его дальше',
+            ua: 'Укриття перекриє замок, ящик або пульт: поставте його далі',
+            en: 'The cover would block a lock, a crate or a console: place it further away',
+            de: 'Die Deckung würde ein Schloss, eine Kiste oder ein Pult versperren: stell sie weiter weg auf',
+        },
+        mortarRoof: {
+            ru: 'Миномёту нужно открытое небо над стволом',
+            ua: 'Міномету потрібне відкрите небо над стволом',
+            en: 'The mortar needs open sky over its barrel',
+            de: 'Der Mörser braucht freien Himmel über dem Rohr',
+        },
+        mortarSeat: {
+            ru: 'К миномёту здесь не подойти',
+            ua: 'До міномета тут не підійти',
+            en: 'There is no way to the mortar from here',
+            de: 'Von hier kommst du nicht an den Mörser',
+        },
+        mortarNoRoom: {
+            ru: 'Миномёт не помещается в инвентарь',
+            ua: 'Міномет не поміщається в інвентар',
+            en: 'The mortar does not fit in your inventory',
+            de: 'Der Mörser passt nicht in dein Inventar',
         },
     },
 };

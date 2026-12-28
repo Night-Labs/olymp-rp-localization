@@ -57,6 +57,12 @@ export default {
         de: 'Du hast den Sprengsatz platziert, warte auf die Explosion',
         pl: 'Podłożyłeś ładunek wybuchowy, czekaj na detonację',
     },
+    cantReachCrate: {
+        ru: 'К этой стороне ящика не подойти, попробуйте с другой',
+        ua: 'До цього боку ящика не підійти, спробуйте з іншого',
+        en: "You can't get to this side of the crate, try another one",
+        de: 'Diese Seite der Kiste ist nicht erreichbar, versuche es von einer anderen',
+    },
     youHaveNoBomb: {
         ru: 'У вас нет C4',
         ua: 'У вас немає C4',

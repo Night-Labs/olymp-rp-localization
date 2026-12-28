@@ -142,10 +142,10 @@ export default {
             de: 'Dein Lkw wartet auf dem Hof des Sägewerks.',
         },
         truckAlready: {
-            ru: 'У вас уже есть арендованный грузовик.',
-            ua: 'У вас уже є орендована вантажівка.',
-            en: 'You already have a rented truck.',
-            de: 'Du hast bereits einen gemieteten Lkw.',
+            ru: 'У вашей бригады уже есть грузовик.',
+            ua: 'У вашої бригади вже є вантажівка.',
+            en: 'Your crew already has a truck.',
+            de: 'Deine Kolonne hat bereits einen Lkw.',
         },
         noSpot: {
             ru: 'Площадка занята, освободите место и попробуйте снова.',
@@ -154,10 +154,10 @@ export default {
             de: 'Der Hof ist belegt. Mach einen Platz frei und versuche es erneut.',
         },
         truckWrecked: {
-            ru: 'Ваш арендованный грузовик уничтожен.',
-            ua: 'Вашу орендовану вантажівку знищено.',
-            en: 'Your rented truck was wrecked.',
-            de: 'Dein gemieteter Lkw wurde zerstört.',
+            ru: 'Грузовик бригады уничтожен. Чтобы работать дальше, арендуйте новый у бригадира.',
+            ua: 'Вантажівку бригади знищено. Щоб працювати далі, орендуйте нову в бригадира.',
+            en: 'The crew truck was wrecked. Rent a new one from the foreman to keep working.',
+            de: 'Der Lkw der Kolonne wurde zerstört. Miete beim Vorarbeiter einen neuen, um weiterzuarbeiten.',
         },
         notYourTruck: {
             ru: 'Это чужой арендованный грузовик.',

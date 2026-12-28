@@ -614,6 +614,12 @@ export const settings = {
         de: 'Aktiviert oder deaktiviert Trunkenheits-Bildeffekte und den betrunkenen Gangstil für deinen Charakter',
         pl: 'Włącza lub wyłącza ekranowe efekty upojenia i pijany chód dla twojej postaci',
     },
+    flashbangDarkDesc: {
+        ru: 'Светошумовая граната ослепляет чёрным экраном вместо белого. Сила и длительность ослепления не меняются',
+        ua: 'Світлошумова граната засліплює чорним екраном замість білого. Сила й тривалість засліплення не змінюються',
+        en: 'A flashbang blinds you with a black screen instead of a white one. The strength and duration stay the same',
+        de: 'Eine Blendgranate blendet dich mit einem schwarzen statt einem weißen Bildschirm. Stärke und Dauer bleiben gleich',
+    },
     disableMusicPlayerDesc: {
         ru: 'Отключает звук всех музыкальных плееров в игровом мире',
         ua: 'Вимикає звук всіх музичних плеєрів у ігровому світі',
@@ -1483,6 +1489,12 @@ export const settings = {
         en: 'Drunk Effects',
         de: 'Trunkenheitseffekte',
         pl: 'Efekty upojenia',
+    },
+    flashbangDark: {
+        ru: 'Чёрный экран от светошумовой',
+        ua: 'Чорний екран від світлошумової',
+        en: 'Black flashbang screen',
+        de: 'Schwarzer Blendgranaten-Bildschirm',
     },
 
     aspectRatio: {

@@ -30,11 +30,11 @@ export default {
             en: 'You are on the headrig: saw the logs into boards.',
             de: 'Du stehst an der Blockbandsäge: Säge die Stämme zu Brettern.',
         },
-        forklift: {
-            ru: 'Вы на погрузчике: развозите поддоны с досками по местам на складе.',
-            ua: 'Ви на навантажувачі: розвозьте піддони з дошками по місцях на складі.',
-            en: 'You are on the forklift: take the board pallets to their bays in the yard.',
-            de: 'Du fährst den Gabelstapler: Bring die Bretterpaletten zu ihren Plätzen im Lager.',
+        firewood: {
+            ru: 'Вы на колке дров: раскалывайте чурбаки и складывайте вязанки в поленницу.',
+            ua: "Ви на колці дров: розколюйте цурбаки й складайте в'язки в дровітню.",
+            en: 'You are splitting firewood: split the rounds and stack the bundles on the rack.',
+            de: 'Du spaltest Brennholz: Spalte die Klötze und schichte die Bündel ins Regal.',
         },
         carpentry: {
             ru: 'Вы в столярке: собирайте изделия по заказам.',
@@ -50,16 +50,82 @@ export default {
         de: 'Die Kettensäge ist in deinen Taschen: Benutze sie im Inventar, um sie in die Hand zu nehmen.',
     },
     truckSwitchConfirm: {
-        ru: 'У вас арендован грузовик: при смене участка он вернётся без возврата денег. Смените участок в окне у бригадира.',
-        ua: 'У вас орендовано вантажівку: при зміні ділянки вона повернеться без повернення грошей. Змініть ділянку у вікні в бригадира.',
-        en: 'You have a rented truck: switching stations returns it with no refund. Switch in the window at the foreman.',
-        de: 'Du hast einen gemieteten Lkw: Beim Wechsel des Arbeitsplatzes geht er ohne Erstattung zurück. Wechsle im Fenster beim Vorarbeiter.',
+        ru: 'На вас числится манипулятор. Чтобы сменить участок, подойдите к бригадиру.',
+        ua: 'На вас записаний маніпулятор. Щоб змінити ділянку, підійдіть до бригадира.',
+        en: 'The crane truck is in your name. Go to the foreman to switch stations.',
+        de: 'Der Kran-Lkw läuft auf deinen Namen. Geh zum Vorarbeiter, um den Arbeitsplatz zu wechseln.',
     },
     truckReturned: {
         ru: 'Арендованный грузовик возвращён на базу, аренда не возвращается.',
         ua: 'Орендовану вантажівку повернуто на базу, оренда не повертається.',
         en: 'The rented truck went back to the yard; the rent is not refunded.',
         de: 'Der gemietete Lkw ist zurück auf dem Hof; die Miete wird nicht erstattet.',
+    },
+    truckInherited: {
+        ru: 'Манипулятор теперь записан на вас.',
+        ua: 'Маніпулятор тепер записаний на вас.',
+        en: 'The crane truck is in your name now.',
+        de: 'Der Kran-Lkw läuft jetzt auf deinen Namen.',
+    },
+    truckPassed: {
+        ru: 'Манипулятор остался у бригады, теперь за него отвечает {{name}}.',
+        ua: 'Маніпулятор залишився в бригади, тепер за нього відповідає {{name}}.',
+        en: 'The crane truck stays with the crew, {{name}} is in charge of it now.',
+        de: 'Der Kran-Lkw bleibt bei der Kolonne, jetzt ist {{name}} dafür zuständig.',
+    },
+    noTruck: {
+        ru: 'Без манипулятора лес не валят: арендуйте новый у бригадира.',
+        ua: 'Без маніпулятора ліс не валять: орендуйте новий у бригадира.',
+        en: 'No felling without a crane truck: rent a new one from the foreman.',
+        de: 'Ohne Kran-Lkw wird nicht gefällt: Miete beim Vorarbeiter einen neuen.',
+    },
+    crewJoined: {
+        ru: '{{name}} теперь в вашей бригаде.',
+        ua: '{{name}} тепер у вашій бригаді.',
+        en: '{{name}} joined your crew.',
+        de: '{{name}} ist jetzt in deiner Kolonne.',
+    },
+    crewLeft: {
+        ru: '{{name}} больше не в вашей бригаде.',
+        ua: '{{name}} більше не у вашій бригаді.',
+        en: '{{name}} left your crew.',
+        de: '{{name}} ist nicht mehr in deiner Kolonne.',
+    },
+    crewAway: {
+        ru: '{{name}} вышел из игры. Место в бригаде сохраняется {{minutes}} мин.',
+        ua: '{{name}} вийшов із гри. Місце в бригаді зберігається {{minutes}} хв.',
+        en: '{{name}} left the game. Their place in the crew is kept for {{minutes}} min.',
+        de: '{{name}} hat das Spiel verlassen. Der Platz in der Kolonne bleibt {{minutes}} Min. frei.',
+    },
+    shiftResumed: {
+        ru: 'Вы всё ещё на смене, можно продолжать работу.',
+        ua: 'Ви все ще на зміні, можна продовжувати роботу.',
+        en: 'You are still on shift, carry on.',
+        de: 'Du bist noch in der Schicht, mach einfach weiter.',
+    },
+    truckStored: {
+        ru: 'Площадка занята. Ваш манипулятор на хранении, заберите его у бригадира бесплатно, когда место освободится.',
+        ua: 'Майданчик зайнятий. Ваш маніпулятор на зберіганні, заберіть його в бригадира безкоштовно, коли місце звільниться.',
+        en: 'The yard is full. Your crane truck is in storage: get it from the foreman for free once a spot clears.',
+        de: 'Der Hof ist voll. Dein Kran-Lkw ist eingelagert: Hol ihn kostenlos beim Vorarbeiter, sobald ein Platz frei ist.',
+    },
+    shiftResumedTruck: {
+        ru: 'Вы всё ещё на смене. Манипулятор на месте, он отмечен на карте.',
+        ua: 'Ви все ще на зміні. Маніпулятор на місці, його позначено на мапі.',
+        en: 'You are still on shift. The crane truck is waiting for you, it is marked on the map.',
+        de: 'Du bist noch in der Schicht. Der Kran-Lkw wartet auf dich, er ist auf der Karte markiert.',
+    },
+    crewFull: {
+        ru: 'В этой бригаде уже нет мест.',
+        ua: 'У цій бригаді вже немає місць.',
+        en: 'This crew is already full.',
+        de: 'Diese Kolonne ist schon voll.',
+    },
+    crewGone: {
+        ru: 'Этой бригады рядом уже нет.',
+        ua: 'Цієї бригади поруч уже немає.',
+        en: 'This crew is no longer nearby.',
+        de: 'Diese Kolonne ist nicht mehr in der Nähe.',
     },
     stopped: {
         ru: 'Смена окончена. Сделано: {{units}}, заработано: {{earned}}.',
@@ -130,7 +196,7 @@ export default {
     guide: {
         station: {
             headrig: { ru: 'Пилорама', ua: 'Пилорама', en: 'Headrig', de: 'Blockbandsäge' },
-            forklift: { ru: 'Погрузчик', ua: 'Навантажувач', en: 'Forklift', de: 'Gabelstapler' },
+            firewood: { ru: 'Колка дров', ua: 'Колка дров', en: 'Firewood', de: 'Brennholz' },
             carpentry: { ru: 'Столярный цех', ua: 'Столярний цех', en: 'Carpentry shop', de: 'Tischlerei' },
         },
         free: {
@@ -146,11 +212,11 @@ export default {
                 en: 'Walk up to a free headrig, it is marked on the map',
                 de: 'Geh zu einer freien Blockbandsäge, sie ist auf der Karte markiert',
             },
-            forklift: {
-                ru: 'Подойдите к свободному погрузчику, он отмечен на карте',
-                ua: 'Підійдіть до вільного навантажувача, його позначено на карті',
-                en: 'Walk up to a free forklift, it is marked on the map',
-                de: 'Geh zu einem freien Gabelstapler, er ist auf der Karte markiert',
+            firewood: {
+                ru: 'Подойдите к свободной колоде на террасе, она отмечена на карте',
+                ua: 'Підійдіть до вільної колоди на терасі, її позначено на карті',
+                en: 'Walk up to a free chopping block on the terrace, it is marked on the map',
+                de: 'Geh zu einem freien Hackklotz auf der Terrasse, er ist auf der Karte markiert',
             },
             carpentry: {
                 ru: 'Подойдите ко входу в столярный цех, он отмечен на карте',
@@ -166,11 +232,11 @@ export default {
                 en: 'Every headrig is taken right now: wait for one or take another station',
                 de: 'Alle Blockbandsägen sind gerade belegt: Warte auf eine freie oder nimm einen anderen Arbeitsplatz',
             },
-            forklift: {
-                ru: 'Все погрузчики сейчас заняты: дождитесь свободного или возьмите другой участок',
-                ua: 'Усі навантажувачі зараз зайняті: дочекайтеся вільного або візьміть іншу ділянку',
-                en: 'Every forklift is taken right now: wait for one or take another station',
-                de: 'Alle Gabelstapler sind gerade belegt: Warte auf einen freien oder nimm einen anderen Arbeitsplatz',
+            firewood: {
+                ru: 'Все колоды сейчас заняты: дождитесь свободной или возьмите другой участок',
+                ua: 'Усі колоди зараз зайняті: дочекайтеся вільної або візьміть іншу ділянку',
+                en: 'Every chopping block is taken right now: wait for one or take another station',
+                de: 'Alle Hackklötze sind gerade belegt: Warte auf einen freien oder nimm einen anderen Arbeitsplatz',
             },
             carpentry: {
                 ru: 'В столярном цехе сейчас нет мест: дождитесь или возьмите другой участок',
@@ -192,11 +258,11 @@ export default {
                 en: 'A headrig is free: press E at it',
                 de: 'Eine Blockbandsäge ist frei: Drück dort E',
             },
-            forklift: {
-                ru: 'Есть свободный погрузчик: нажмите E у него',
-                ua: 'Є вільний навантажувач: натисніть E біля нього',
-                en: 'A forklift is free: press E at it',
-                de: 'Ein Gabelstapler ist frei: Drück dort E',
+            firewood: {
+                ru: 'Есть место на колке дров: нажмите E у колоды',
+                ua: 'Є місце на колці дров: натисніть E біля колоди',
+                en: 'A chopping block is free: press E at it',
+                de: 'Ein Hackklotz ist frei: Drück dort E',
             },
             carpentry: {
                 ru: 'В столярном цехе есть место: нажмите E у входа',
@@ -207,7 +273,7 @@ export default {
         },
         at: {
             headrig: { ru: 'Пилорама', ua: 'Пилорама', en: 'Headrig', de: 'Blockbandsäge' },
-            forklift: { ru: 'Погрузчик', ua: 'Навантажувач', en: 'Forklift', de: 'Gabelstapler' },
+            firewood: { ru: 'Колка дров', ua: 'Колка дров', en: 'Firewood', de: 'Brennholz' },
             carpentry: { ru: 'Столярный цех', ua: 'Столярний цех', en: 'Carpentry shop', de: 'Tischlerei' },
         },
     },
@@ -244,6 +310,8 @@ export default {
             },
             boards: { ru: 'Заготовки', ua: 'Заготовки', en: 'Blanks', de: 'Zuschnitte' },
             nails: { ru: 'Гвозди', ua: 'Цвяхи', en: 'Nails', de: 'Nägel' },
+            split: { ru: 'Расколото', ua: 'Розколото', en: 'Split', de: 'Gespalten' },
+            rack: { ru: 'Поленница', ua: 'Дровітня', en: 'Rack', de: 'Regal' },
             product: {
                 pallet: { ru: 'Поддон', ua: 'Піддон', en: 'Pallet', de: 'Palette' },
                 crate: { ru: 'Ящик', ua: 'Ящик', en: 'Crate', de: 'Kiste' },
@@ -263,11 +331,11 @@ export default {
                 en: 'Saw the logs on the headrig',
                 de: 'Säge die Stämme an der Blockbandsäge',
             },
-            forklift: {
-                ru: 'Развозите поддоны по местам на складе',
-                ua: 'Розвозьте піддони по місцях на складі',
-                en: 'Take the pallets to their bays',
-                de: 'Bring die Paletten zu ihren Plätzen',
+            firewood: {
+                ru: 'Колите дрова и складывайте поленницу',
+                ua: 'Коліть дрова й складайте дровітню',
+                en: 'Split firewood and stack it on the rack',
+                de: 'Spalte Brennholz und schichte es ins Regal',
             },
             carpentry: {
                 ru: 'Собирайте изделия в столярке',
@@ -289,11 +357,11 @@ export default {
                 en: 'Logs sawn',
                 de: 'Stämme gesägt',
             },
-            palletStacked: {
-                ru: 'Поддоны расставлены',
-                ua: 'Піддони розставлено',
-                en: 'Pallets stacked',
-                de: 'Paletten abgestellt',
+            firewoodStacked: {
+                ru: 'Вязанки сложены',
+                ua: "В'язки складено",
+                en: 'Firewood stacked',
+                de: 'Brennholz geschichtet',
             },
             productBuilt: {
                 ru: 'Изделия собраны',

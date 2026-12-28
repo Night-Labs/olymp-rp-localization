@@ -2,7 +2,7 @@
 // `systems/insideJob/fixes`, `components/SecurityScreens.vue` and what it holds).
 export const screens = {
     sabotageMap: {
-        title: { ru: 'План диверсий', ua: 'План диверсій', en: 'Sabotage plan', de: 'Sabotageplan' },
+        title: { ru: 'Карта диверсий', ua: 'Карта диверсій', en: 'Sabotage map', de: 'Sabotagekarte' },
         pick: {
             ru: 'Выбери диверсию: один клик запускает её',
             ua: 'Обери диверсію: один клік запускає її',
@@ -43,10 +43,10 @@ export const screens = {
 
     blood: {
         hint: {
-            ru: 'На жилете кровь: смой её у раковины',
-            ua: 'На жилеті кров: змий її біля раковини',
-            en: 'Blood on your vest: wash it at a sink',
-            de: 'Blut an deiner Weste: wasch es am Waschbecken ab',
+            ru: 'На форме кровь: смой её у раковины',
+            ua: 'На формі кров: змий її біля раковини',
+            en: 'Blood on your suit: wash it at a sink',
+            de: 'Blut an deinem Anzug: wasch es am Waschbecken ab',
         },
     },
 
