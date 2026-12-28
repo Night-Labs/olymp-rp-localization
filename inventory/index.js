@@ -393,10 +393,10 @@ const inventory = {
             pl: 'Przeszukanie przerwane: pojazd jest za daleko',
         },
         notSeizable: {
-            ru: 'Изымать можно только оружие, патроны и запрещённые предметы',
-            ua: 'Вилучати можна лише зброю, набої та заборонені предмети',
-            en: 'Only weapons, ammunition and illegal items can be seized',
-            de: 'Beschlagnahmt werden können nur Waffen, Munition und illegale Gegenstände',
+            ru: 'Изымать можно только оружие, обвесы, патроны и запрещённые предметы',
+            ua: 'Вилучати можна лише зброю, обвіси, набої та заборонені предмети',
+            en: 'Only weapons, attachments, ammunition and illegal items can be seized',
+            de: 'Beschlagnahmt werden können nur Waffen, Aufsätze, Munition und illegale Gegenstände',
             pl: 'Zatrzymać można tylko broń, amunicję i nielegalne przedmioty',
         },
         freeSlotOnly: {
