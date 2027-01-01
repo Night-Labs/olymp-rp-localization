@@ -59,7 +59,7 @@ export default {
         ru: 'При достижении рефералом 5 лвл - ваш реферал получает 250 а вы 50 ',
         ua: 'При досягненні рефералом 5 рівня - ваш реферал отримує 250 а ви 50 ',
         en: 'Upon reaching level 5 by your referral, they get 250 and you get 50 ',
-        de: 'Bei Erreichen von Level 5 durch deinen Empfehlungsnehmer erhältst du 50 ',
+        de: 'Sobald der von dir geworbene Spieler Level 5 erreicht, erhält er 250 und du 50 ',
         pl: 'Po osiągnięciu poziomu 5 przez poleconego, otrzymuje on 250 a Ty 50 ',
         zh: '当你的推荐达到5级时，他们得到250，你得到50',
     },

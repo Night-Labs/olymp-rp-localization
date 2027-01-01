@@ -268,7 +268,7 @@ export default {
                 ru: 'Знакомится с пассажирками',
                 ua: 'Знайомитися з пасажирками',
                 en: 'Get acquainted with female passengers',
-                de: 'Sich mit weiblichen Fahrgästen anfreunden',
+                de: 'Mit weiblichen Fahrgästen flirten',
                 pl: 'Zapoznawać się z pasażerkami',
             },
         },

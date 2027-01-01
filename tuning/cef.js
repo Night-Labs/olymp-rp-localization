@@ -812,7 +812,7 @@ export const cef = {
         ru: 'Придайте своему авто индивидуальности окрасив его элементы в один из 16,7 млн оттенков цветов.',
         ua: 'Надайте своєму авто індивідуальності, пофарбувавши його елементи в один із 16,7 млн відтінків кольорів.',
         en: 'Give your car a unique look by painting its elements in one of 16.7 million color shades.',
-        de: 'Färbe dein Auto nach deinen Wünschen und Geschmack ein',
+        de: 'Verleihe deinem Fahrzeug einen individuellen Look, indem du einzelne Teile in einer von 16,7 Millionen Farben lackierst.',
         pl: 'Nadaj swojemu samochodowi wyjątkowy wygląd, malując jego elementy w jednym z 16,7 miliona odcieni kolorów.',
         zh: '选择涂装颜色，使其外观独一无二',
     },

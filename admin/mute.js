@@ -45,7 +45,7 @@
         'ru': 'Вы размутили игрока {{name}}',
         'ua': 'Ви розмутіли гравця {{name}}',
         'en': 'You have unmuted player {{name}}',
-        'de': 'Du hast die Stummschaltung für den Spieler {{name}} aufgehoben',
+        'de': 'Du hast die Stummschaltung von {{name}} aufgehoben',
         'pl': 'Odmutowałeś gracza {{name}}',
     },
     successUnmuteOffline: {

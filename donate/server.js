@@ -420,7 +420,7 @@ export const server = {
             ru: 'Получен кейс {{name}} {{quantity}} шт.',
             ua: 'Отримано кейс {{name}} {{quantity}} шт.',
             en: 'Received case {{name}} {{quantity}} pcs.',
-            de: 'Case {{name}} {{quantity}} pcs. erhalten',
+            de: 'Case {{name}} {{quantity}} Stk. erhalten',
             pl: 'Otrzymano kejs {{name}} {{quantity}} szt.',
         },
     },

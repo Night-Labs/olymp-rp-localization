@@ -94,7 +94,7 @@ export default {
         ru: 'Отвезите этот транспорт на вашу базу',
         ua: 'Відвезіть цей транспорт на вашу базу',
         en: 'Drive this vehicle to your base',
-        de: 'Bringe dieses Fahrzeug zu Ihrer Basis',
+        de: 'Bring dieses Fahrzeug zu eurer Basis',
         pl: 'Zawieź ten pojazd do swojej bazy',
     },
     trackingBlip: {
