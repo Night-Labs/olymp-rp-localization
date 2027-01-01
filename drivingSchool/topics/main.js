@@ -507,7 +507,7 @@ export default {
             ru: 'Если вдруг ваше личное Т/С будет каким-либо образом уничтожено, не волнуйтесь - вы всегда сможете восстановить его через Телефон > Транспорт за символическую плату. После восстановления на нём не будет ни царапинки.',
             ua: 'Якщо раптом ваш особистий Т/З буде якимось чином знищено, не хвилюйтесь - ви завжди зможете відновити його через Телефон > Транспорт за символічну плату. Після відновлення на ньому не буде жодної подряпини.',
             en: "If your personal vehicle is destroyed in any way, don't worry - you can always restore it via Phone > Transport for a nominal fee. After restoration, it will be without a scratch.",
-            de: 'Sollte Ihr persönliches Fahrzeug auf irgendeine Weise zerstört werden, machen Sie sich keine Sorgen - Sie können es jederzeit über Telefon > Transport gegen eine geringe Gebühr wiederherstellen. Nach der Wiederherstellung wird es keinen einzigen Kratzer haben.',
+            de: 'Sollte dein persönliches Fahrzeug auf irgendeine Weise zerstört werden, mach dir keine Sorgen - du kannst es jederzeit über Telefon > Fahrzeuge gegen eine geringe Gebühr wiederherstellen. Nach der Wiederherstellung wird es keinen einzigen Kratzer haben.',
             pl: 'Jeśli Twój osobisty pojazd zostanie w jakikolwiek sposób zniszczony, nie martw się - zawsze możesz go odzyskać przez Telefon > Transport za symboliczną opłatą. Po odzyskaniu nie będzie na nim ani jednej rysy.',
         },
         question: {

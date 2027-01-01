@@ -889,7 +889,7 @@ export const list = {
                 ru: 'Вы прикалываетесь?',
                 ua: 'Ви жартуєте?',
                 en: 'Are you joking?',
-                de: 'Machen Sie Witze?',
+                de: 'Machst du Witze?',
                 pl: 'Żartujesz?',
                 zh: '你在开玩笑吗?',
             },

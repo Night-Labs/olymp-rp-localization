@@ -28,7 +28,7 @@ export default {
             ru: 'Я проверила ваш статус категории {{category}}\n\nУ вас нет прав этой категории, Стоимость этой категории {{price}}, Вы хотите начать обучение?',
             ua: 'Я перевірила ваш статус категорії {{category}}\n\nУ вас немає прав цієї категорії, Вартість цієї категорії {{price}}, Бажаєте розпочати навчання?',
             en: 'I checked your status for category {{category}}\n\nYou do not have a license for this category, The cost of this category is {{price}}, Would you like to start training?',
-            de: 'Ich habe Ihren Status für die Kategorie {{category}} überprüft\n\nSie haben keine Berechtigung für diese Kategorie, Die Kosten für diese Kategorie betragen {{price}}, Möchten Sie mit der Schulung beginnen?',
+            de: 'Ich habe den Status deiner Führerscheinklasse {{category}} überprüft.\n\nDu besitzt noch keinen Führerschein dieser Klasse. Die Ausbildung kostet {{price}}. Möchtest du damit beginnen?',
             pl: 'Sprawdziłam Twój status dla kategorii {{category}}\n\nNie masz uprawnień do tej kategorii, Koszt tej kategorii to {{price}}, Czy chcesz rozpocząć szkolenie?',
         },
         // Has license
@@ -36,7 +36,7 @@ export default {
             ru: 'Я проверила ваш статус категории {{category}}\n\nУ вас есть права этой категории и они действительны до {{expire}}, после чего вам вам нужно будет обновить их, вы сможете сделать это у нас абсолютно бесплатно пройдя тест и практику снова, либо пропустить это заплатив {{price}}',
             ua: 'Я перевірила ваш статус категорії {{category}}\n\nУ вас є права цієї категорії, і вони дійсні до {{expire}}, після чого вам потрібно буде оновити їх. Ви зможете зробити це у нас абсолютно безкоштовно, пройшовши тест і практику знову, або пропустити це, заплативши {{price}}',
             en: 'I have checked your {{category}} category status.\n\nYou have rights for this category, and they are valid until {{expire}}, after which you will need to renew them. You can do this with us absolutely free by passing the test and practice again, or skip it by paying {{price}}',
-            de: 'Ich habe deinen Status für die Kategorie {{category}} überprüft.\n\nDu hast Rechte für diese Kategorie, und diese sind bis zum {{expire}} gültig. Danach musst du diese erneuern. du kannst\n\n dies bei uns absolut kostenlos tun, indem du den Test und die Praxis erneut absolvieren, oder es überspringen, indem du {{price}} bezahlst.',
+            de: 'Ich habe den Status deiner Führerscheinklasse {{category}} überprüft.\n\nDu besitzt einen Führerschein dieser Klasse, er ist bis {{expire}} gültig. Danach musst du ihn erneuern. Du kannst ihn dann bei uns kostenlos verlängern, indem du die theoretische und praktische Prüfung erneut ablegst, oder die Prüfungen gegen eine Gebühr von {{price}} überspringen.',
             pl: 'Sprawdziłam Twój status kategorii {{category}}.\n\nMasz uprawnienia do tej kategorii i są one ważne do {{expire}}, po czym będziesz musiał je odnowić. Możesz to zrobić u nas całkowicie za darmo, ponownie zdając test i praktykę, lub pominąć to, płacąc {{price}}',
         },
         // Expired license
@@ -44,7 +44,7 @@ export default {
             ru: 'Я проверила ваш статус категории {{category}}\n\nУ вас есть права этой категории, но они истекли {{expired}}, вы можете обновить их абсолютно бесплатно пройдя тест и практику снова, либо пропустить это заплатив {{price}}$',
             ua: 'Я перевірила ваш статус категорії {{category}}\n\nУ вас є права цієї категорії, але вони закінчилися {{expired}}, ви можете оновити їх абсолютно безкоштовно, пройшовши тест і практику знову, або пропустити це, заплативши {{price}}$',
             en: 'I have checked your {{category}} category status.\n\nYou have rights for this category, but they expired on {{expired}}. You can renew them completely free by taking the test and practice again, or skip this by paying {{price}}$.',
-            de: 'Ich habe deinen Status für die Kategorie {{category}} überprüft.\n\nDu hast Rechte für diese Kategorie, aber diese sind am {{expired}} abgelaufen. Du kannst\n\n diese absolut kostenlos erneuern, indem du den Test und die Praxis erneut absolvieren, oder dies überspringen, indem du {{price}}$ bezahlst.',
+            de: 'Ich habe den Status deiner Führerscheinklasse {{category}} überprüft.\n\nDu besitzt einen Führerschein dieser Klasse, allerdings ist er am {{expired}} abgelaufen. Du kannst ihn kostenlos verlängern, indem du die theoretische und praktische Prüfung erneut ablegst, oder die Prüfungen gegen eine Gebühr von {{price}}$ überspringen.',
             pl: 'Sprawdziłam Twój status w kategorii {{category}}.\n\nPosiadasz uprawnienia do tej kategorii, ale wygasły one {{expired}}. Możesz je odnowić całkowicie za darmo, ponownie zdając test i praktykę, lub pominąć to, płacąc {{price}}$.',
         },
 
@@ -106,7 +106,7 @@ export default {
             ru: 'Начать обучение',
             ua: 'Розпочати навчання',
             en: 'Start learning',
-            de: 'Lernen begien',
+            de: 'Ausbildung beginnen',
             pl: 'Rozpocznij naukę',
         },
 
